@@ -221,7 +221,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
       <div class="about-columns"><div class="about-content">
         <section>
           <h3>本地数据</h3>
-          <p>专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，不使用 Cookie。</p>
+          <p>专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，以及访问者所在国家和浏览器语言，不保存 IP 地址，不使用 Cookie。</p>
         </section>
         <section>
           <h3>山谷的来源</h3>

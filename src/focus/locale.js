@@ -82,7 +82,7 @@ const english = {
   "自适应": "Automatic",
   "关于专注山谷": "About Focus Valley",
   "本地数据": "Local data",
-  "专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，不使用 Cookie。": "Focus history stays in this browser. Your goal appears in this session and on its share card. Personal information stays on your device. The site only counts, anonymously, how often it is opened and how many sessions start and finish. No cookies.",
+  "专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，以及访问者所在国家和浏览器语言，不保存 IP 地址，不使用 Cookie。": "Focus history stays in this browser. Your goal appears in this session and on its share card. Personal information stays on your device. The site only counts, anonymously, how often it is opened and how many sessions start and finish, plus visitors' country and browser language. No IP addresses are stored. No cookies.",
   "山谷的来源": "Valley credits",
   "山谷、原版旅人和基础动作源自 Patch（@blendi）的": "The valley, original traveler and base animations come from Patch (@blendi)’s ",
   "。原作代码采用 MIT 许可，美术素材采用 CC0 1.0。": ". The original code uses the MIT license and the art uses CC0 1.0.",
