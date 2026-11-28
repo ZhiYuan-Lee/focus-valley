@@ -2,6 +2,7 @@ import { drawShareQr } from './share-qr.js';
 import { bindTemplate, isEnglish, t } from './locale.js';
 import { qualityKey, qualityNames } from './quality.js';
 import { createSeasonMusic } from './season-music.js';
+import { count } from './count.js'; // 专注山谷：匿名计数
 // 专注山谷：设置 → 专注漫游 → 完成，完成页可预览和保存分享卡。
 // 计时用真实时间，不随帧；标签页隐藏时画面停了，计时照走。
 import './focus.css';
@@ -220,7 +221,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
       <div class="about-columns"><div class="about-content">
         <section>
           <h3>本地数据</h3>
-          <p>专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。</p>
+          <p>专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，不使用 Cookie。</p>
         </section>
         <section>
           <h3>山谷的来源</h3>
@@ -271,6 +272,8 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
   const endControl = $('[data-act="end"]');
   const soundControl = $('[data-act="mute"]');
   const aboutControl = $('[data-act="about"]');
+  $('[data-f="save"]').addEventListener('click', () => count('save-card')); // 专注山谷：匿名计数
+  count('open');
   const about = $('#valley-about');
   const preferences = $('#valley-preferences');
   // 专注山谷：LICENSE 按固定列宽手动换行，显示时把段落内的换行合并，版权行仍各占一行
@@ -702,6 +705,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     goalInput.blur();
     wheel.blur();
     store.set('zsg-prefs', { minutes, ...choices });
+    count('start');
     music?.select(selectedMusic());
     sounds.start();
     chime(0.0001);
@@ -737,6 +741,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     holdEnd();
     if (!session.pausedAt) session.pausedAt = Date.now();
     session.early = early;
+    count(early ? 'end-early' : 'complete');
     const done = Math.min(session.total, Math.max(0, elapsed()));
     const mins = Math.round(done / 60000);
     const completed = session;
@@ -1024,6 +1029,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
         sw, sh, 0, 0, photo.width, photo.height);
       sharePhoto = photo;
       drawShareCard(completed, photo);
+      count('share-card');
       show('card');
     };
   }
