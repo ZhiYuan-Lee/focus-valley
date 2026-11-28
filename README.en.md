@@ -41,9 +41,7 @@ A derivative of [painted-valley](https://git.patch.gg/blendi/painted-valley), an
 
 ### Settings panel
 
-The screenshot shows the Chinese interface; the English one has the same layout.
-
-![The settings panel](.github/readme/settings.jpg)
+![The settings panel](.github/readme/settings-en.jpg)
 
 <details>
 <summary>English interface</summary>
