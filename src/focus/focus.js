@@ -198,6 +198,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
         </section>
         <section><h3>显示</h3>
           <label class="timer-option">显示计时器<input type="checkbox" role="switch" data-show-timer></label>
+          ${preferenceSlider('clockSize','计时器大小',0,100,5)}
           ${preferenceSlider('opacity','界面不透明度',0,100,1)}
           <div role="group" aria-label="界面颜色"><span>界面颜色</span><div class="display-palettes">
             ${PALETTES.map(({id,name,rgb}) => `<button type="button" data-color="${id}"><i style="background:rgb(${rgb})" aria-hidden="true"></i>${name}</button>`).join('')}
@@ -429,6 +430,10 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
   function applyTimer() {
     levels.showTimer = timerSwitch.checked;
     root.classList.toggle('hide-session-clock', !levels.showTimer);
+    // 专注山谷：计时器关掉时，大小滑轨跟着停用。
+    const size = preferences.querySelector('[data-preference="clockSize"]');
+    size.disabled = !levels.showTimer;
+    size.closest('.preference-slider').classList.toggle('is-disabled', !levels.showTimer);
   }
   applyTimer();
   timerSwitch.addEventListener('change', () => {
@@ -459,6 +464,8 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     preferences.querySelector(`output[for="${slider.id}"]`).value = display;
     slider.setAttribute('aria-valuetext', display);
     if (key === 'opacity') applyGlass();
+    // 专注山谷：计时器大小 0–100% 线性对应原尺寸的 0.6–1.8 倍，默认 50% 即原尺寸的 1.2 倍。
+    else if (key === 'clockSize') root.style.setProperty('--timer-scale', 0.6 + value * 0.012);
     else if (key === 'music') music?.setVolume(value / 100);
     else if (key === 'pace') {
       for (const preset of preferences.querySelectorAll('[data-pace]')) preset.setAttribute('aria-pressed', Number(preset.dataset.pace) === value);
@@ -466,7 +473,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
   }
   for (const slider of sliders) {
     const saved = savedLevels[slider.dataset.preference];
-    slider.value = Number.isFinite(saved) ? saved : (slider.dataset.preference === 'opacity' ? 60 : 100);
+    slider.value = Number.isFinite(saved) ? saved : ({ opacity: 60, clockSize: 50 }[slider.dataset.preference] ?? 100);
     applySlider(slider);
     slider.addEventListener('input', () => applySlider(slider));
     slider.addEventListener('change', () => store.set('zsg-controls', levels));

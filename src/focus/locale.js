@@ -68,6 +68,7 @@ const english = {
   "显示": "Display",
   "显示计时器": "Show timer",
   "界面不透明度": "Interface opacity",
+  "计时器大小": "Timer size",
   "界面颜色": "Interface color",
   "雾蓝": "Mist blue",
   "野蔷薇": "Wild rose",

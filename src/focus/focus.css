@@ -327,13 +327,21 @@
   text-shadow: none;
 }
 .clock-ridges {
-  width: 43px;
+  width: calc(43px * var(--timer-scale, 1));
   height: auto;
+}
+/* 专注山谷：数字和山谷小图标压在白云上时也能看清。
+   每位数字裁在自己的小框里，用 text-shadow 会被裁出方块，所以投影加在整行和图标上。 */
+.clock,
+.clock-ridges {
+  filter: drop-shadow(0 1px 0 rgba(16, 34, 46, 0.5)) drop-shadow(0 1px 14px rgba(16, 34, 46, 0.5));
 }
 .clock {
   display: flex;
   align-items: center;
   font: 400 clamp(40px, 5vw, 54px)/1 var(--song);
+  /* 专注山谷：设置里的“计时器大小”，--timer-scale 为相对原尺寸的倍数。 */
+  font-size: calc(clamp(40px, 5vw, 54px) * var(--timer-scale, 1));
   font-variant-numeric: lining-nums tabular-nums;
   letter-spacing: 0.02em;
 }
@@ -1083,6 +1091,8 @@
 .preferences .preference-slider { display: grid; grid-template-columns: 1fr auto; align-items: center; margin: 10px 0; }
 .preference-slider input { grid-column: 1 / -1; width: 100%; margin: 0; height: 24px; accent-color: #d9ebef; cursor: pointer; }
 .preference-slider output { font-variant-numeric: tabular-nums; }
+.preference-slider.is-disabled { opacity: 0.45; }
+.preference-slider.is-disabled input { cursor: default; }
 .preferences section + section { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgb(255 255 255 / 22%); }
 
 .dock.at-card { padding-inline: 6px; grid-template-columns: minmax(0, 0fr) minmax(0, 0fr) minmax(0, 1.2fr) repeat(3, minmax(0, 1fr)); }
