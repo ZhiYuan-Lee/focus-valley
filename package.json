@@ -1,5 +1,5 @@
 {
-  "name": "painted-valley",
+  "name": "focus-valley",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -14,5 +14,11 @@
   "devDependencies": {
     "playwright-core": "^1.64.1",
     "vite": "8.3.5"
+  },
+  "description": "A bilingual focus timer with a wandering companion in a hand-painted 3D valley.",
+  "repository": "https://github.com/ZhiYuan-Lee/focus-valley",
+  "author": "ZhiYuan Lee",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }

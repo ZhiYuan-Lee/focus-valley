@@ -1,3 +1,7 @@
+> 以下保留上游 painted-valley 的文字，以致谢作者并记录来源。文中的 Git LFS、上游工具、截图目录及 Sonniss 环境音描述均针对原作。本仓库的实际内容见[来源与许可登记](NOTICE.md)。
+>
+> The upstream painted-valley notes below are preserved for attribution and provenance. References to Git LFS, upstream tools, the shots directory and Sonniss ambience describe the original project. See the [Focus Valley notice](NOTICE.md) for this distribution.
+
 # Missing assets
 
 The released demo has ten sounds. Five are in this repo: the footsteps (CC0). The other five aren't, because they come from the **Sonniss GDC Game Audio Bundles**, whose licence lets anyone use the sounds in a game but not pass them on as sound files. This file lists each one so you can get it and put it back.

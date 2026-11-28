@@ -1,3 +1,7 @@
+> 以下保留上游 painted-valley 的文字，以致谢作者并记录来源。文中的 Git LFS、上游工具、截图目录及 Sonniss 环境音描述均针对原作。本仓库的实际内容见[来源与许可登记](../NOTICE.md)。
+>
+> The upstream painted-valley notes below are preserved for attribution and provenance. References to Git LFS, upstream tools, the shots directory and Sonniss ambience describe the original project. See the [Focus Valley notice](../NOTICE.md) for this distribution.
+
 # Credits
 
 - The grass, flowers and frame finish come from Patch's grass block (`blendi/touch-grass`), restyled here.

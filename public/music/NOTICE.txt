@@ -1,7 +1,10 @@
-专注山谷 · 四季背景音乐
-用户使用 Suno 生成。保留权利，不随 MIT / CC0 授权，仅供本站使用。
+四季背景音乐 / Seasonal music — Focus Valley
 
-春  Cherry Bloss over the Valley
-夏  Hand-Painted Valley
-秋  Amber Maple Walk
-冬  Fresh Snow Absorption
+四季背景音乐由 ZhiYuan Lee 使用 Suno 生成。ZhiYuan Lee 保留所有权利。这些录音不随本仓库的 MIT 或 CC0 许可提供，仅供专注山谷网站使用。未经许可，不得复制、再分发或用于其他项目。
+
+ZhiYuan Lee generated these four tracks using Suno. All rights reserved by ZhiYuan Lee. These recordings are excluded from the repository’s MIT and CC0 licenses and are for use only on the Focus Valley website. Copying, redistribution or use in other projects requires permission.
+
+春 / Spring — Cherry Bloss over the Valley
+夏 / Summer — Hand-Painted Valley
+秋 / Autumn — Amber Maple Walk
+冬 / Winter — Fresh Snow Absorption

@@ -1,0 +1,53 @@
+# 专注山谷来源与许可 / Focus Valley attribution and licensing
+
+## 代码 / Code
+
+[painted-valley](https://git.patch.gg/blendi/painted-valley) 由 Patch（@blendi）创作，提供山谷场景、旅人和渲染基础。ZhiYuan Lee 在此基础上开发专注流程、漫游与分享卡（含二维码，`src/focus/`）、同行动物（`src/valley/companions/`）、季节变化（`src/valley/seasons.js`）与夜空（`src/valley/sky.js`）。原作及新增代码采用 [MIT](LICENSE)，上游单独标为 CC0 的人物文件和第三方依赖沿用各自许可。
+
+Patch (@blendi) created the valley, traveler and rendering foundation. ZhiYuan Lee added the focus timer, roaming, share cards and QR code, animal companions, seasons and night sky in the files listed above. MIT covers the upstream and new code, with the original CC0 designations for specific character files and the dependency licenses below preserved.
+
+## 美术与素材 / Art and assets
+
+| 来源 / Source | 内容 / Material | 许可 / License |
+|---|---|---|
+| Patch、MakeHuman、Quaternius | 山谷画面、旅人模型与动作 / Valley artwork, traveler model and animations | CC0 1.0 |
+| ambientCG、Kenney | 地表贴图、草地脚步声 / Ground textures and grass footsteps | CC0 1.0 |
+| ZhiYuan Lee | 程序绘制的四季、夜空、白兔、狐狸、奶牛猫、柴犬；四季首帧截图与中英文漫游范围图 / Seasonal and night-sky artwork, rabbit, fox, tuxedo cat and Shiba Inu, seasonal opening stills and both roaming maps | CC0 1.0 |
+
+以上美术适用 [CC0 1.0](public/LICENSES/CC0-1.0.txt)。首帧取自山谷场景；漫游图依据项目地形与可漫游范围绘制。本项目不包含也不使用 Sonniss 环境音。
+
+The opening stills depict the rendered scene. The maps illustrate the project’s terrain and approximate roaming area. Focus Valley neither includes nor uses the Sonniss ambience recordings.
+
+## 音乐 / Music
+
+四季背景音乐仅供专注山谷网站使用。ZhiYuan Lee 保留所有权利，详见[音乐声明](public/music/NOTICE.txt)。
+
+The four seasonal recordings are reserved for use on the Focus Valley website. All rights reserved by ZhiYuan Lee. See the [music notice](public/music/NOTICE.txt).
+
+## 第三方依赖 / Dependencies
+
+- three.js（MIT）。随构建生成完整的第三方声明 `THIRD-PARTY-NOTICES.md`。The build includes the bundled dependency notices.
+- Rapier（Apache-2.0）。源码附有 [Rapier 许可](src/figure/rapier/LICENSE)，发布包附有 [RAPIER-LICENSE.txt](public/RAPIER-LICENSE.txt)。The license accompanies both the source and the distribution.
+
+### 上游许可附录原文 / Original upstream license appendix
+
+以下原文移自上游许可末尾，描述上游演示版。The following historical text describes the upstream demo.
+
+Third-party parts
+
+three.js, MIT License, Copyright (c) 2010-2025 three.js authors. Installed by
+npm; its notice ships with the built demo as THIRD-PARTY-NOTICES.md.
+
+Rapier, by Dimforge (Sebastien Crozet and contributors), Apache License 2.0.
+src/figure/rapier/ holds @dimforge/rapier3d-compat 0.21.0 with its licence
+(src/figure/rapier/LICENSE). https://rapier.rs
+
+The pictures and sounds in this repo (public/textures/, the footsteps in
+public/audio/, shots/) are CC0 1.0: see LICENCE-NOTES.md and
+public/LICENSES/CC0-1.0.txt.
+
+Patch's starter man and his clips (public/figure/) are CC0 1.0: see
+LICENCE-NOTES.md.
+
+The released demo also plays five recordings that are not in this repo and
+are not under an open licence: see MISSING_ASSETS.md.

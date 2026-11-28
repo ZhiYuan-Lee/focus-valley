@@ -11,6 +11,7 @@ execSync(`node "${path.join(here, 'node_modules/vite/bin/vite.js')}" build --con
 
 const put = (from, to) => fs.cpSync(path.join(here, from), path.join(dist, to), { recursive: true });
 put('LICENSE', 'LICENSE.txt');
+put('NOTICE.md', 'NOTICE.md');
 put('LICENCE-NOTES.md', 'LICENCE-NOTES.md');
 
 // The recordings that are here, so the demo asks for no others: the footsteps always, and the five ambiences
