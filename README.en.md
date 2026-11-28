@@ -12,7 +12,7 @@ Write down one thing you want to do. While you focus, a companion wanders throug
 |---|---|---|---|
 | ![Spring](public/valley-first-frame-spring.jpg) | ![Summer](public/valley-first-frame.jpg) | ![Autumn](public/valley-first-frame-autumn.jpg) | ![Winter](public/valley-first-frame-winter.jpg) |
 
-![The companion wandering through the valley](public/readme/roaming.webp)
+![The companion wandering through the valley](.github/readme/roaming.webp)
 
 ## Start a session
 
@@ -26,7 +26,7 @@ Switch between English and Chinese in Settings.
 
 Focus totals and preferences stay in the current browser. The app uses no cookies or visitor analytics and does not upload goals or personal data. The browser requests scene scripts, models, textures and audio from the host. When embedded, the upstream component can send rendering state and frame rate to its parent page.
 
-Use a desktop browser with WebGL 2 and hardware acceleration. The full static build is about 28.4 MiB including all four soundtracks. Opening the site loads the scene; starting a session loads the selected music. Actual transfer size depends on caching and compression.
+Use a desktop browser with WebGL 2 and hardware acceleration. The full static build is about 25.8 MiB including all four soundtracks. Opening the site loads the scene; starting a session loads the selected music. Actual transfer size depends on caching and compression.
 
 ## Local development
 
