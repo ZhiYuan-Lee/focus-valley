@@ -12,7 +12,7 @@ A quiet focus timer with a companion wandering through a hand-painted valley. [E
 |---|---|---|---|
 | ![春](public/valley-first-frame-spring.jpg) | ![夏](public/valley-first-frame.jpg) | ![秋](public/valley-first-frame-autumn.jpg) | ![冬](public/valley-first-frame-winter.jpg) |
 
-<!-- TODO: 漫游动图 -->
+![角色在山谷中漫游](public/readme/roaming.webp)
 
 ## 开始一段专注
 
@@ -26,7 +26,7 @@ A quiet focus timer with a companion wandering through a hand-painted valley. [E
 
 专注统计和偏好保存在当前浏览器。应用不使用 Cookie、未接入访问统计服务，也不会上传目标或个人数据。浏览器会向托管站点请求场景脚本、模型、贴图和音频。嵌入其他页面时，上游组件可向父页面发送渲染状态和帧率。
 
-建议用支持 WebGL 2 的电脑浏览器，并开启硬件加速。完整静态资源约 25.8 MiB，包含四季音乐；首次打开会加载场景资源，开始专注时再按选曲加载音乐，实际传输量取决于缓存和压缩。
+建议用支持 WebGL 2 的电脑浏览器，并开启硬件加速。完整静态资源约 28.4 MiB，包含四季音乐；首次打开会加载场景资源，开始专注时再按选曲加载音乐，实际传输量取决于缓存和压缩。
 
 ## 本地开发
 
