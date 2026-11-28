@@ -272,7 +272,10 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
   const aboutControl = $('[data-act="about"]');
   const about = $('#valley-about');
   const preferences = $('#valley-preferences');
-  about.querySelector('[data-mit]').textContent = mitLicense.trim();
+  // 专注山谷：LICENSE 按固定列宽手动换行，显示时把段落内的换行合并，版权行仍各占一行
+  about.querySelector('[data-mit]').textContent = mitLicense.trim().split(/\n\s*\n/)
+    .map((para) => (/^Copyright /m.test(para) ? para : para.replace(/\s*\n\s*/g, ' ')))
+    .join('\n\n');
   about.querySelector('[data-upstream]').textContent = upstreamLicenses.trim();
   const wheel = $('.minute-wheel');
   const options = [...wheel.children];

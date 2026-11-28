@@ -4,7 +4,7 @@ Write down one thing you want to do. While you focus, a companion wanders throug
 
 [简体中文](README.md)
 
-[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) · Online demo coming soon
+[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) · [Live demo](https://zhiyuan-lee.github.io/focus-valley/)
 
 ![Summer in Focus Valley](public/valley-first-frame.jpg)
 

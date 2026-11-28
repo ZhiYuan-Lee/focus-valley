@@ -4,7 +4,7 @@
 
 A quiet focus timer with a companion wandering through a hand-painted valley. [English](README.en.md)
 
-[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) · 在线体验（即将开放）
+[![MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) · [在线体验](https://zhiyuan-lee.github.io/focus-valley/)
 
 ![专注山谷的夏日草地](public/valley-first-frame.jpg)
 
