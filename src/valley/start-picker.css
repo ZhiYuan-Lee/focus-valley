@@ -1,0 +1,35 @@
+.start-picking { cursor: grab; touch-action: none; }
+.start-picking:active { cursor: grabbing; }
+
+.start-picker {
+  position: fixed;
+  inset: auto auto clamp(12px, 3vw, 32px) clamp(12px, 3vw, 32px);
+  z-index: 3;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: min(330px, calc(100% - 24px));
+  padding: 18px 20px;
+  border: 1px solid var(--valley-glass-edge);
+  border-radius: 18px;
+  background: var(--valley-glass-tint);
+  backdrop-filter: var(--valley-glass-filter);
+  color: #fff;
+  font: 15px/1.55 var(--song);
+}
+
+.start-picker h1 { margin: 0; font-size: 19px; font-weight: 400; }
+.start-picker p { margin: 5px 0 0; color: #edf4e8; }
+.start-picker-message:empty { display: none; }
+.start-picker-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 12px; }
+.start-picker button {
+  min-height: 36px;
+  padding: 4px 14px;
+  border: 1px solid #e4ede5;
+  border-radius: 20px;
+  background: #e4ede5;
+  color: #1a3228;
+  font: inherit;
+  cursor: pointer;
+}
+.start-picker a { color: inherit; text-underline-offset: 4px; }
+.start-picker :focus-visible { outline: 2px solid #fff; outline-offset: 3px; }

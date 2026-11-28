@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" preserveAspectRatio="none">
+  <defs>
+    <filter id="soft" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="glint" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="3"/></filter>
+    <path id="current" d="M-130 75 C65 39 154 250 360 191 S610 54 827 120 S1030 225 1100 166 M-100 387 C102 447 193 265 381 286 S609 495 803 414 S951 322 1090 353"/>
+    <linearGradient id="pearl"><stop stop-color="#fff9d9" stop-opacity=".12"/><stop offset=".3" stop-color="#f9ffed" stop-opacity=".65"/><stop offset=".53" stop-color="#eff5dd" stop-opacity=".1"/><stop offset=".8" stop-color="#fff9df" stop-opacity=".62"/><stop offset="1" stop-color="#eff6e7" stop-opacity=".1"/></linearGradient>
+  </defs>
+  <g fill="none">
+    <use href="#current" transform="translate(0 16)" stroke="#799f97" opacity=".30" stroke-width="35" filter="url(#soft)"/>
+    <use href="#current" stroke="url(#pearl)" stroke-width="28" filter="url(#soft)"/>
+    <use href="#current" stroke="url(#pearl)" opacity=".51" stroke-width="5" filter="url(#glint)"/>
+  </g>
+</svg>
