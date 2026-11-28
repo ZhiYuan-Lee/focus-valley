@@ -6,7 +6,7 @@
 
 **网页版番茄时钟，记录下你要完成的事，设定专注时间，接着让小伙伴在山谷里，伴随着舒缓的音乐，一边漫步一边陪伴你吧～**
 
-基于 Patch（@blendi）的开源项目 [painted-valley](https://git.patch.gg/blendi/painted-valley) 二次创作，谢谢 Patch 把这座山谷开放出来。
+基于 Blendi（[@BlendiByl](https://x.com/BlendiByl)）在 Patch 上开源的项目 [painted-valley](https://patch.gg/blendi/painted-valley) 二次创作，谢谢 Blendi 把这座山谷开放出来。
 
 **简体中文** · [English](README.en.md)
 
@@ -157,7 +157,7 @@ npm run serve      # http://127.0.0.1:5383
 
 ## 六、来源与致谢
 
-专注山谷是 Patch（@blendi）的开源项目 [painted-valley](https://git.patch.gg/blendi/painted-valley) 的二次创作。原作代码采用 MIT、美术采用 CC0，允许自由改编。谢谢 Patch 把这座山谷开放出来。
+专注山谷是 Blendi（[@BlendiByl](https://x.com/BlendiByl)）在 Patch 上开源的项目 [painted-valley](https://patch.gg/blendi/painted-valley) 的二次创作。原作代码采用 MIT、美术采用 CC0，允许自由改编。谢谢 Blendi 把这座山谷开放出来。
 
 | 原作提供 | 本项目新增 |
 |---|---|

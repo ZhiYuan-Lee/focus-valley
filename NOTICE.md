@@ -2,9 +2,9 @@
 
 ## 代码 / Code
 
-[painted-valley](https://git.patch.gg/blendi/painted-valley) 由 Patch（@blendi）创作，提供山谷场景、旅人和渲染基础。ZhiYuan Lee 在此基础上开发专注流程、漫游与分享卡（含二维码，`src/focus/`）、同行动物（`src/valley/companions/`）、季节变化（`src/valley/seasons.js`）与夜空（`src/valley/sky.js`）。原作及新增代码采用 [MIT](LICENSE)，上游单独标为 CC0 的人物文件和第三方依赖沿用各自许可。
+[painted-valley](https://patch.gg/blendi/painted-valley) 由 Blendi（@BlendiByl）在 Patch 上创作并开源（版权声明为 Patch，见 [LICENSE](LICENSE)），提供山谷场景、旅人和渲染基础。ZhiYuan Lee 在此基础上开发专注流程、漫游与分享卡（含二维码，`src/focus/`）、同行动物（`src/valley/companions/`）、季节变化（`src/valley/seasons.js`）与夜空（`src/valley/sky.js`）。原作及新增代码采用 [MIT](LICENSE)，上游单独标为 CC0 的人物文件和第三方依赖沿用各自许可。
 
-Patch (@blendi) created the valley, traveler and rendering foundation. ZhiYuan Lee added the focus timer, roaming, share cards and QR code, animal companions, seasons and night sky in the files listed above. MIT covers the upstream and new code, with the original CC0 designations for specific character files and the dependency licenses below preserved.
+Blendi (@BlendiByl) created the valley, traveler and rendering foundation and released them on Patch (copyright notice: Patch, see LICENSE). ZhiYuan Lee added the focus timer, roaming, share cards and QR code, animal companions, seasons and night sky in the files listed above. MIT covers the upstream and new code, with the original CC0 designations for specific character files and the dependency licenses below preserved.
 
 ## 美术与素材 / Art and assets
 

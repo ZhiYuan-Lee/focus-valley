@@ -225,7 +225,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
         </section>
         <section>
           <h3>山谷的来源</h3>
-          <p>山谷、原版旅人和基础动作源自 Patch（@blendi）的 <a href="https://git.patch.gg/blendi/painted-valley" target="_blank" rel="noopener noreferrer">painted-valley</a>。原作代码采用 MIT 许可，美术素材采用 CC0 1.0。</p>
+          <p>山谷、原版旅人和基础动作源自 Blendi（@BlendiByl）在 Patch 上开源的 <a href="https://patch.gg/blendi/painted-valley" target="_blank" rel="noopener noreferrer">painted-valley</a>。原作代码采用 MIT 许可，美术素材采用 CC0 1.0。</p>
         </section>
         <section>
           <h3>我们做了什么</h3>

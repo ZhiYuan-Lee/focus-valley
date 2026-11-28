@@ -6,7 +6,7 @@
 
 **A Pomodoro timer in your browser. Write down what you want to get done, set a focus time, and let a little companion walk through the valley with you, to calm music, while you work.**
 
-A derivative of [painted-valley](https://git.patch.gg/blendi/painted-valley), an open-source project by Patch (@blendi). Thank you, Patch, for opening up this valley.
+A derivative of [painted-valley](https://patch.gg/blendi/painted-valley), an open-source project by Blendi ([@BlendiByl](https://x.com/BlendiByl)) on Patch. Thank you, Blendi, for opening up this valley.
 
 [简体中文](README.md) · **English**
 
@@ -164,7 +164,7 @@ Every push to `main` is built and deployed to GitHub Pages by GitHub Actions.
 
 ## 6. Origins and credits
 
-Focus Valley is a derivative of [painted-valley](https://git.patch.gg/blendi/painted-valley), an open-source project by Patch (@blendi). The original code is MIT-licensed and the art is CC0, both free to adapt. Thank you, Patch, for opening up this valley.
+Focus Valley is a derivative of [painted-valley](https://patch.gg/blendi/painted-valley), an open-source project by Blendi ([@BlendiByl](https://x.com/BlendiByl)) on Patch. The original code is MIT-licensed and the art is CC0, both free to adapt. Thank you, Blendi, for opening up this valley.
 
 | From the original | Added in Focus Valley |
 |---|---|
