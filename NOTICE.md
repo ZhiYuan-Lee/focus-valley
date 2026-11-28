@@ -18,7 +18,7 @@ Patch (@blendi) created the valley, traveler and rendering foundation. ZhiYuan L
 
 Upstream CC0 assets retain their original license, including the original scene elements visible in the opening stills. ZhiYuan Lee’s new artwork, seasonal opening stills and both roaming maps are licensed under CC BY 4.0. The rendering code remains MIT-licensed. The opening stills depict the rendered scene. The maps illustrate the project’s terrain and approximate roaming area. Focus Valley neither includes nor uses the Sonniss ambience recordings.
 
-[README 配图](.github/readme/)（漫游动图、各时刻与同行者截图、完成页、分享卡、设置与英文界面截图）录自本项目，采用 CC BY 4.0。画面中的原作部分仍为 CC0。
+[README 配图](.github/readme/)（四季漫游动图、各时刻与同行者截图、完成页、分享卡、设置与英文界面截图）录自本项目，采用 CC BY 4.0。画面中的原作部分仍为 CC0。
 
 The README images in [.github/readme/](.github/readme/) (the roaming animation and the screenshots of times of day, companions, the session summary, share card, settings and English interface) were recorded from this project and are licensed under CC BY 4.0. Upstream CC0 elements in them retain their original license.
 

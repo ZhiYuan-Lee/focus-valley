@@ -1,10 +1,12 @@
 <div align="center">
 
-<a href="https://zhiyuan-lee.github.io/focus-valley/"><img src=".github/readme/roaming.webp" width="100%" alt="The companion wandering through the hand-painted valley"></a>
+<a href="https://zhiyuan-lee.github.io/focus-valley/"><img src=".github/readme/roaming.webp" width="100%" alt="The valley in all four seasons at once, companions walking while the focus timer runs"></a>
 
 # Focus Valley
 
-**Write down one thing you want to do. A small companion walks through a hand-painted valley for exactly as long as you focus.**
+**A Pomodoro timer in your browser. Write down what you want to get done, set a focus time, and let a little companion walk through the valley with you, to calm music, while you work.**
+
+A derivative of [painted-valley](https://git.patch.gg/blendi/painted-valley), an open-source project by Patch (@blendi). Thank you, Patch, for opening up this valley.
 
 [简体中文](README.md) · **English**
 
@@ -14,22 +16,45 @@
 
 </div>
 
-Most focus timers give you a number counting down. Focus Valley turns that time into a walk: your companion wanders the valley for as long as you focus, the interface shrinks to the time left and a thin progress line, and the rest of the screen belongs to the landscape. When you finish, you can see the path you walked.
+## 1. How to use it
 
-**Best on a desktop browser** with hardware acceleration. No sign-up.
+### Steps
 
-## Highlights
+**Open it in Chrome, Edge or Safari on a computer.** No sign-up needed.
 
-- **A painting that moves**: grassy slopes in two flat tones of light and shade, clustered tree crowns and towering clouds, like the backgrounds of a hand-drawn animated film.
-- **Seasons and times of day**: spring, summer, autumn and winter, each at morning, afternoon, dusk or night. Night brings a sky full of stars.
-- **Five companions**: a traveler, a rabbit, a fox, a tuxedo cat and a Shiba Inu, with the camera following a little way behind.
-- **It finds its own way**: across roughly 0.82 km² of valley, your companion avoids water, steep slopes and shrubs on its way to the great tree, the flower slope, the lakeshore and the village overlook.
-- **A look back at the walk**: the summary draws your route, the landmarks you passed and the distance walked, and keeps today's and all-time focus totals.
-- **A share card**: your goal, time, route and a QR code for the site on one image, saved with a click.
-- **Built to stay open for hours**: timing follows the real clock, drawing stops while the tab is hidden, it offers smoother graphics if the frame rate drops, and it keeps the screen awake while you focus.
-- **Chinese and English, history kept local**: goals and focus history stay in your own browser. No cookies.
+1. **Set a goal.** Open the [live demo](https://zhiyuan-lee.github.io/focus-valley/), choose **Start focusing** and write down what you want to focus on, like "finish chapter three". Then set how long you want to focus, say 25 minutes. The interface follows your browser language; you can change it in Settings.
+2. **Set up the walk.** Pick the time of day (morning / afternoon / dusk / night), the season (spring / summer / autumn / winter) and the companion who will keep you company (traveler / rabbit / fox / tuxedo cat / Shiba Inu), in any combination.
+3. **Start focusing.** Choose **Start focusing** and the walk begins! Your companion wanders the valley as it pleases: to the great tree, the flower slope, the lakeshore, or up the hill to look out over the village. The camera follows gently behind, so you see the scenery along the way. For a more immersive view, go full screen (F). To make it your own, open **Settings** at the bottom (S) to change walking speed, sound, display and more (see the settings panel below).
+4. **Get on with your work.** While your companion walks, you focus on your own thing. To pause, choose **Pause** (Space); to end early, press and hold **Hold to end**.
+5. **When time is up, look back.** After the session you can see the route you walked and save a share card to send to friends. Don't worry: your goals, focus history and preferences stay in your own browser and are never uploaded.
 
-## Seasons
+### Shortcuts
+
+| Key | Action |
+|---|---|
+| Space | Pause / resume |
+| Hold Enter | End the session |
+| M | Sound on / off |
+| F | Full screen |
+| S | Settings: walking speed, music and volume, timer visibility and size, interface color and opacity, graphics, language |
+| I | About and licenses |
+
+### Settings panel
+
+The screenshot shows the Chinese interface; the English one has the same layout.
+
+![The settings panel](.github/readme/settings.jpg)
+
+<details>
+<summary>English interface</summary>
+
+![The welcome screen in English](.github/readme/welcome-en.jpg)
+
+</details>
+
+## 2. Features
+
+### Seasons
 
 | Spring | Summer |
 |---|---|
@@ -39,19 +64,25 @@ Most focus timers give you a number counting down. Focus Valley turns that time 
 
 Each season has its own soundtrack, or pick a track yourself in Settings.
 
-## Times of day
+### Times of day
 
-| Morning | Afternoon | Dusk | Night |
-|---|---|---|---|
-| ![Morning](.github/readme/time-morning.jpg) | ![Afternoon](.github/readme/time-afternoon.jpg) | ![Dusk](.github/readme/time-dusk.jpg) | ![A starry night](.github/readme/time-night.jpg) |
+| Morning | Afternoon |
+|---|---|
+| ![Morning](.github/readme/time-morning.jpg) | ![Afternoon](.github/readme/time-afternoon.jpg) |
+| **Dusk** | **Night** |
+| ![Dusk](.github/readme/time-dusk.jpg) | ![A starry night](.github/readme/time-night.jpg) |
 
-## Companions
+### Companions
 
-| Traveler | Rabbit | Fox | Tuxedo cat | Shiba Inu |
-|---|---|---|---|---|
-| ![Traveler](.github/readme/companion-traveler.jpg) | ![Rabbit](.github/readme/companion-rabbit.jpg) | ![Fox](.github/readme/companion-fox.jpg) | ![Tuxedo cat](.github/readme/companion-cat.jpg) | ![Shiba Inu](.github/readme/companion-shiba.jpg) |
+| Traveler | Rabbit |
+|---|---|
+| ![Traveler](.github/readme/companion-traveler.jpg) | ![Rabbit](.github/readme/companion-rabbit.jpg) |
+| **Fox** | **Tuxedo cat** |
+| ![Fox](.github/readme/companion-fox.jpg) | ![Tuxedo cat](.github/readme/companion-cat.jpg) |
+| **Shiba Inu** | |
+| ![Shiba Inu](.github/readme/companion-shiba.jpg) | |
 
-## After the walk
+### Session summary
 
 <table>
 <tr>
@@ -64,36 +95,58 @@ Each season has its own soundtrack, or pick a track yourself in Settings.
 </tr>
 </table>
 
-## How to use it
+## 3. Privacy
 
-1. Open the [live demo](https://zhiyuan-lee.github.io/focus-valley/) and choose **Start focusing**. The interface follows your browser language; you can change it in Settings.
-2. Write a one-line goal, then pick a duration, season, time of day and companion.
-3. Your companion sets off on its own. Pause for a break and carry on from the same spot; ending early takes a long press, so it never happens by accident.
-4. Look back over the route and create a share card.
+- Your goals, focus history and preferences stay in your own browser and are never uploaded.
+- To know how many people use it, in China and elsewhere, the site anonymously counts how often it is opened, how many sessions start and finish, and how many share cards are made, plus visitors' country and browser language. Counting is done by [GoatCounter](https://www.goatcounter.com/), which derives the country from the IP address and does not store the IP. No cookies, no identifiers stored in your browser, and no referrer, screen size, region or goal text. Nothing at all is counted when your browser sends Do Not Track.
 
-| Key | Action |
-|---|---|
-| Space | Pause / resume |
-| Hold Enter | End the session |
-| M | Sound on / off |
-| F | Full screen |
-| S | Settings: walking speed, music, interface color and opacity, graphics, language |
-| I | About and licenses |
+## 4. FAQ
 
 <details>
-<summary>English interface</summary>
+<summary>It's stuttering. What can I do?</summary>
 
-![The welcome screen in English](.github/readme/welcome-en.jpg)
+First make sure hardware acceleration (also called graphics acceleration) is on: in Chrome, turn on "Use graphics acceleration when available" under Settings → System; in Edge, the same option is under Settings → System and performance. Restart the browser afterwards. Safari has it on by default.
+
+If it still stutters, switch Graphics to Balanced or Smooth in Settings. If the frame rate stays low, the site will also suggest switching, on the start screen or after the session ends, never while you focus.
 
 </details>
 
-## Privacy
+<details>
+<summary>Does the timer stop if I switch tabs?</summary>
 
-- Goals, focus time and preferences stay in the current browser and are never uploaded.
-- The site only counts, anonymously, how often it is opened, how many sessions start and finish, and how many share cards are made. No cookies, no identifiers stored in your browser, no referrer, screen size or goal text. Nothing is counted when your browser sends Do Not Track.
-- The browser requests scene scripts, models, textures and audio from the host. The full static build is about 25.8 MiB, and music loads only when a session starts. When embedded, the upstream component can send rendering state and frame rate to its parent page.
+No. Timing follows the real clock, not the frame rate. While the valley is out of sight it stops drawing to save power. During a session the site also asks to keep the screen awake, so it's fine to leave open for hours.
 
-## Run it locally
+</details>
+
+<details>
+<summary>Does it work on a phone?</summary>
+
+It opens, but the valley is made for a computer screen and graphics card, so a computer is recommended.
+
+</details>
+
+<details>
+<summary>Does ending early count toward my totals?</summary>
+
+No. Only sessions you finish count toward "Today" and "Total focus time". You can still look back at the route and make a share card for a session you ended early.
+
+</details>
+
+<details>
+<summary>Where does my companion go?</summary>
+
+There's roughly 0.82 km² of valley to roam. Your companion stays on walkable ground, avoids water, steep slopes and shrubs, and wanders between the great tree, the flower slope, both lakeshores, the village overlook, the woods and the meadow. The Roaming area page under About has a map.
+
+</details>
+
+<details>
+<summary>How much does the site download?</summary>
+
+The full static build is about 25.8 MiB of scene scripts, models, textures and audio; music loads only when a session starts, and only the track you chose. When the site is embedded in another page, the original rendering component sends its rendering state and frame rate to the parent page, with no personal information.
+
+</details>
+
+## 5. Run it locally
 
 You need Node.js (see `engines.node` in [package.json](package.json)) and a browser with WebGL 2.
 
@@ -111,7 +164,7 @@ npm run serve      # http://127.0.0.1:5383
 
 Every push to `main` is built and deployed to GitHub Pages by GitHub Actions.
 
-## Origins and credits
+## 6. Origins and credits
 
 Focus Valley is a derivative of [painted-valley](https://git.patch.gg/blendi/painted-valley), an open-source project by Patch (@blendi). The original code is MIT-licensed and the art is CC0, both free to adapt. Thank you, Patch, for opening up this valley.
 
@@ -124,7 +177,7 @@ Focus Valley is a derivative of [painted-valley](https://git.patch.gg/blendi/pai
 
 Thanks also to Kenney for the footsteps and Quaternius for the base animations (both CC0 1.0).
 
-## Licenses
+## 7. Licenses
 
 - Code: [MIT](LICENSE)
 - Original artwork: [CC0 1.0](public/LICENSES/CC0-1.0.txt)
