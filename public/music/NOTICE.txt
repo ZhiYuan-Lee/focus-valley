@@ -1,8 +1,8 @@
 四季背景音乐 / Seasonal music — Focus Valley
 
-四季背景音乐由 ZhiYuan Lee 使用 Suno 生成。ZhiYuan Lee 保留所有权利。这些录音不随本仓库的 MIT 或 CC0 许可提供，仅供专注山谷网站使用。未经许可，不得复制、再分发或用于其他项目。
+四季背景音乐由 ZhiYuan Lee 使用 Suno 生成。音乐生成时 ZhiYuan Lee 为 Suno 付费订阅用户；依 Suno 服务条款，订阅期间生成的作品归生成者所有。ZhiYuan Lee 保留所有权利。这些录音不随本仓库的 MIT 或 CC0 许可提供，仅供专注山谷网站使用。未经许可，不得复制、再分发或用于其他项目。
 
-ZhiYuan Lee generated these four tracks using Suno. All rights reserved by ZhiYuan Lee. These recordings are excluded from the repository’s MIT and CC0 licenses and are for use only on the Focus Valley website. Copying, redistribution or use in other projects requires permission.
+ZhiYuan Lee generated these four tracks using Suno. ZhiYuan Lee had a paid Suno subscription when the music was generated. Under Suno’s terms of service, works generated during the paid subscription belong to their creator. All rights reserved by ZhiYuan Lee. These recordings are excluded from the repository’s MIT and CC0 licenses and are for use only on the Focus Valley website. Copying, redistribution or use in other projects requires permission.
 
 春 / Spring — Cherry Bloss over the Valley
 夏 / Summer — Hand-Painted Valley

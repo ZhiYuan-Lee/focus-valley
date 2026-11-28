@@ -241,12 +241,12 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
           <figure class="range-map"><figcaption>虚线内为可漫游的区域。</figcaption><img src="./roaming-valley${isEnglish() ? '-en' : ''}.webp" loading="lazy" width="900" height="900" alt="山谷俯视图：起点位于中央，湖岸在右下方。"></figure>
         </section>
         <section id="about-licenses" hidden><h3 tabindex="-1">开源许可</h3>
-            <p>专注山谷新增的网页代码采用 MIT 许可。感谢 Kenney 的脚步声和 Quaternius 的基础动作（CC0 1.0）、three.js（MIT）和 Rapier（Apache-2.0）。</p>
+            <p>专注山谷新增的网页代码采用 MIT 许可。本项目新增的四季、夜空与同行动物美术采用 CC BY 4.0。感谢 Kenney 的脚步声和 Quaternius 的基础动作（CC0 1.0）、three.js（MIT）和 Rapier（Apache-2.0）。</p>
             <h4>MIT 许可原文</h4><pre data-mit></pre>
             <h4>原作许可明细</h4><pre data-upstream></pre>
         </section>
         <section id="about-music" hidden><h3 tabindex="-1">四季配乐</h3>
-            <p>四首背景音乐由专注山谷使用 Suno 生成，保留权利，仅供本站使用。</p>
+            <p>四首背景音乐由 ZhiYuan Lee 使用 Suno 生成，保留权利，仅供本站使用。</p>
             <ul>
               <li>春 · Cherry Bloss over the Valley</li>
               <li>夏 · Hand-Painted Valley</li>

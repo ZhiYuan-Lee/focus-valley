@@ -55,6 +55,6 @@ Thanks to Patch (@blendi) for creating and sharing [painted-valley](https://git.
 
 ## Licensing and feedback
 
-The code is [MIT-licensed](LICENSE). Upstream and new artwork are available under [CC0 1.0](public/LICENSES/CC0-1.0.txt). See the [attribution and licensing register](NOTICE.md) for individual sources and third-party exceptions. ZhiYuan Lee reserves all rights to the four seasonal recordings, which are for use only on the Focus Valley website. See the [music notice](public/music/NOTICE.txt).
+The code is [MIT-licensed](LICENSE). Upstream artwork is available under [CC0 1.0](public/LICENSES/CC0-1.0.txt). New artwork is licensed under [CC BY 4.0](public/LICENSES/CC-BY-4.0.txt). Credit the creator when sharing or adapting it. See the [attribution and licensing register](NOTICE.md) for individual sources and third-party exceptions. ZhiYuan Lee reserves all rights to the four seasonal recordings, which are for use only on the Focus Valley website. See the [music notice](public/music/NOTICE.txt).
 
 Report a problem or suggest an idea on [GitHub Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues).

@@ -55,6 +55,6 @@ npm run serve
 
 ## 许可与反馈
 
-代码采用 [MIT 许可](LICENSE)。原作及新增美术按 [CC0 1.0](public/LICENSES/CC0-1.0.txt) 提供；各部分来源和第三方例外见[来源与许可登记](NOTICE.md)。四季音乐由 ZhiYuan Lee 保留所有权利，仅供本站使用，详见[音乐声明](public/music/NOTICE.txt)。
+代码采用 [MIT 许可](LICENSE)。原作美术采用 [CC0 1.0](public/LICENSES/CC0-1.0.txt)。本项目新增美术采用 [CC BY 4.0](public/LICENSES/CC-BY-4.0.txt)，转载或二创请署名。各部分来源和第三方例外见[来源与许可登记](NOTICE.md)。四季音乐由 ZhiYuan Lee 保留所有权利，仅供本站使用，详见[音乐声明](public/music/NOTICE.txt)。
 
 欢迎在 [GitHub Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues) 反馈问题或提出建议。

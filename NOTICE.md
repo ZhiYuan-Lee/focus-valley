@@ -12,11 +12,15 @@ Patch (@blendi) created the valley, traveler and rendering foundation. ZhiYuan L
 |---|---|---|
 | Patch、MakeHuman、Quaternius | 山谷画面、旅人模型与动作 / Valley artwork, traveler model and animations | CC0 1.0 |
 | ambientCG、Kenney | 地表贴图、草地脚步声 / Ground textures and grass footsteps | CC0 1.0 |
-| ZhiYuan Lee | 程序绘制的四季、夜空、白兔、狐狸、奶牛猫、柴犬；四季首帧截图与中英文漫游范围图 / Seasonal and night-sky artwork, rabbit, fox, tuxedo cat and Shiba Inu, seasonal opening stills and both roaming maps | CC0 1.0 |
+| ZhiYuan Lee | 程序绘制的四季、夜空、白兔、狐狸、奶牛猫、柴犬；四季首帧截图与中英文漫游范围图 / Seasonal and night-sky artwork, rabbit, fox, tuxedo cat and Shiba Inu, seasonal opening stills and both roaming maps | CC BY 4.0 |
 
-以上美术适用 [CC0 1.0](public/LICENSES/CC0-1.0.txt)。首帧取自山谷场景；漫游图依据项目地形与可漫游范围绘制。本项目不包含也不使用 Sonniss 环境音。
+原作及上游第三方美术仍适用 [CC0 1.0](public/LICENSES/CC0-1.0.txt)。ZhiYuan Lee 新增的美术、四季首帧截图与中英文漫游范围图采用 [CC BY 4.0](public/LICENSES/CC-BY-4.0.txt)，绘制代码仍采用 MIT。截图中原作部分仍为 CC0。首帧取自山谷场景；漫游图依据项目地形与可漫游范围绘制。本项目不包含也不使用 Sonniss 环境音。
 
-The opening stills depict the rendered scene. The maps illustrate the project’s terrain and approximate roaming area. Focus Valley neither includes nor uses the Sonniss ambience recordings.
+Upstream CC0 assets retain their original license, including the original scene elements visible in the opening stills. ZhiYuan Lee’s new artwork, seasonal opening stills and both roaming maps are licensed under CC BY 4.0. The rendering code remains MIT-licensed. The opening stills depict the rendered scene. The maps illustrate the project’s terrain and approximate roaming area. Focus Valley neither includes nor uses the Sonniss ambience recordings.
+
+建议署名 / Suggested attribution
+
+> 专注山谷 / Focus Valley，ZhiYuan Lee，CC BY 4.0，https://github.com/ZhiYuan-Lee/focus-valley
 
 ## 音乐 / Music
 
