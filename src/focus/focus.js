@@ -331,7 +331,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
   const demoSpeed = Number(params.get('speed'));
   const speed = Number.isFinite(demoSpeed) && demoSpeed > 1 ? demoSpeed : 1; // 演示加速只由链接开启
   let muted = false;
-  const music = params.has('nosound') ? null : createSeasonMusic();
+  const music = sounds.context ? createSeasonMusic(sounds.context) : null;
   const levels = {};
   const savedLevels = store.get('zsg-controls', {});
   levels.color = PALETTES.find(palette => palette.id === (['sand', 'lilac', 'pebble'].includes(savedLevels.color) ? 'rose' : savedLevels.color))?.id ?? PALETTES[0].id;
@@ -471,6 +471,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     else if (key === 'clockSize') root.style.setProperty('--timer-scale', 0.6 + value * 0.012);
     else if (key === 'music') music?.setVolume(value / 100);
     else if (key === 'pace') {
+      if (state === 'focus') armWalkingSound();
       for (const preset of preferences.querySelectorAll('[data-pace]')) preset.setAttribute('aria-pressed', Number(preset.dataset.pace) === value);
     } else sounds.setVolume(key, value / 100);
   }
@@ -630,6 +631,8 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     if (state === 'card' && name !== 'card') sharePhoto = null;
     state = name;
     renderNotice();
+    if (name === 'focus') armWalkingSound();
+    else sounds.stopStepLoop();
     if (name === 'focus') music?.play();
     else music?.stop();
     const managingSession = name === 'focus' || name === 'paused';
@@ -952,7 +955,12 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     par.yaw = ny;
     par.pitch = np;
   }
+  function armWalkingSound() {
+    const interval = companions.stepLength / (1.1 * levels.pace / 100);
+    sounds.armStepLoop(interval, companions.stepVolume, (session.total - elapsed()) / (1000 * speed));
+  }
   function before(dt) {
+    if (state === 'focus' && !document.hidden) sounds.stepHeartbeat(linger, companions.stepVolume);
     if (state === 'focus') record(false);
     // 天色平滑过渡（约 2 秒），树影隔一小段重画一次
     if (hourAnim) {

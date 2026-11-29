@@ -38,6 +38,8 @@ export function createCompanions({ scene, field, wanderer, sounds }) {
     get yaw() { return actor?.root.rotation.y; },
     get seat() { return seat; },
     get canWalk() { return seat < 0.11; },
+    get stepLength() { return traits?.step ?? 0.55; },
+    get stepVolume() { return traits?.volume ?? 0.22; },
     get distance() { return traits?.distance ?? 1; },
     get target() { return (traits?.target ?? 1.35) - (traits?.seatDrop ?? 0.18) * seat; },
     get shadow() { return (traits?.shadow ?? 1.75) - (traits?.shadowDrop ?? 0) * seat; },

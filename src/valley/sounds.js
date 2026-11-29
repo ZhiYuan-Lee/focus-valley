@@ -7,6 +7,8 @@
 // Sound starts on the first click, as browsers ask; everything is fetched and decoded before that, so the click
 // itself costs nothing.
 
+// Shared output level for ambience and footsteps, independent of the preference sliders.
+const VALLEY_OUTPUT_GAIN = 0.8 * 0.85;
 const LOOPS = ['grass', 'leaves', 'summer', 'lake', 'crickets'];
 // 专注山谷：清单取不到时（开发模式）至少有仓库里的脚步声；环境声改为代码合成
 const STEPS = [1, 2, 3, 4, 5].map((i) => `footstepOnGrass${i}Medium`);
@@ -23,8 +25,19 @@ export function createSounds(base = './audio/') {
   let begun = false;
   let lastStep = -1;
   let ambience = null;
+  let stepLoop, stepLevel, nextHeartbeat = 0;
+  let strideBuffer, strideFrames;
+
+  function stopStepLoop() {
+    if (!stepLoop) return;
+    stepLoop.stop();
+    stepLoop.disconnect();
+    stepLevel.disconnect();
+    stepLoop = null;
+  }
 
   return {
+    get context() { return ctx; },
     /** Fetches and decodes the recordings. Call while loading; resolves whether or not there is any sound to have. */
     async load() {
       const Ctx = window.AudioContext || window.webkitAudioContext;
@@ -39,7 +52,7 @@ export function createSounds(base = './audio/') {
       try {
         ctx = new Ctx();
         master = ctx.createGain();
-        master.gain.value = 0.8;
+        master.gain.value = VALLEY_OUTPUT_GAIN;
         master.connect(ctx.destination);
         for (const key of Object.keys(volumes)) {
           channels[key] = ctx.createGain();
@@ -67,7 +80,7 @@ export function createSounds(base = './audio/') {
       if (channels[key]) channels[key].gain.setTargetAtTime(value, ctx.currentTime, 0.015);
     },
     mute(on) {
-      if (master) master.gain.value = on ? 0 : 0.8;
+      if (master) master.gain.value = on ? 0 : VALLEY_OUTPUT_GAIN;
     },
     /** Call from a click. */
     start() {
@@ -89,9 +102,47 @@ export function createSounds(base = './audio/') {
         loops[name] = gain;
       }
     },
+    // Keep a silent fallback armed before the host can stop delivering frames.
+    // Space the original samples at the walking cadence without changing their pitch.
+    armStepLoop(interval, volume, remaining) {
+      stopStepLoop();
+      if (!steps.length || remaining <= 0) return;
+      const spacing = Math.round(interval * ctx.sampleRate);
+      if (!strideBuffer || strideFrames !== spacing) {
+        strideFrames = spacing;
+        strideBuffer = ctx.createBuffer(2, spacing * steps.length, ctx.sampleRate);
+        steps.forEach((sample, i) => {
+          for (let channel = 0; channel < 2; channel++) {
+            const input = sample.getChannelData(Math.min(channel, sample.numberOfChannels - 1));
+            const output = strideBuffer.getChannelData(channel);
+            for (let j = 0; j < input.length; j++) output[(i * spacing + j) % output.length] += input[j];
+          }
+        });
+      }
+      stepLoop = ctx.createBufferSource();
+      stepLoop.buffer = strideBuffer;
+      stepLoop.loop = true;
+      stepLevel = ctx.createGain();
+      stepLevel.gain.value = 0;
+      stepLoop.connect(stepLevel).connect(channels.steps);
+      stepLoop.start();
+      stepLoop.stop(ctx.currentTime + remaining);
+      nextHeartbeat = 0;
+      this.stepHeartbeat(0, volume);
+    },
+    stepHeartbeat(rest, volume) {
+      if (!stepLoop || ctx.currentTime < nextHeartbeat) return;
+      const now = ctx.currentTime;
+      nextHeartbeat = now + 0.12;
+      const gain = stepLevel.gain;
+      gain.cancelScheduledValues(now);
+      gain.setValueAtTime(0, now);
+      gain.setValueAtTime(volume, now + Math.max(0.65, rest));
+    },
+    stopStepLoop,
     /** One footfall, 0 to 1 loud. Never the same recording twice running. */
     step(volume) {
-      if (!ctx || ctx.state !== 'running' || !steps.length) return;
+      if (!ctx || ctx.state !== 'running' || !steps.length || (stepLoop && document.hidden)) return;
       let pick = Math.floor(Math.random() * steps.length);
       if (pick === lastStep) pick = (pick + 1) % steps.length;
       lastStep = pick;
