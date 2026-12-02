@@ -16,9 +16,9 @@ A derivative of [painted-valley](https://patch.gg/blendi/painted-valley), an ope
 
 </div>
 
-## Download the desktop app · 0.1.2
+## Download the desktop app
 
-Focus offline after installation. Your goals, history and preferences stay on this computer. The web and desktop apps keep separate records.
+Once installed, the app works offline.
 
 | Your computer | Installer |
 |---|---|
@@ -28,19 +28,17 @@ Focus offline after installation. Your goals, history and preferences stay on th
 
 On a Mac, check Apple menu → About This Mac to find your chip. Both Mac builds are signed and notarized. The Windows installer is unsigned, so Windows may show “Unknown publisher.”
 
-[Alternative downloads and installation guide on Feishu](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [GitHub Release and SHA-256 checksums](https://github.com/ZhiYuan-Lee/focus-valley/releases/tag/desktop-v0.1.2) · [Desktop source and build instructions](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/desktop/README.md)
+[Alternative downloads and installation guide on Feishu](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [GitHub Release and SHA-256 checksums](https://github.com/ZhiYuan-Lee/focus-valley/releases/tag/desktop-v0.1.2)
 
 ## 1. How to use it
 
-### Using the web version
+Open [Focus Valley in your browser](https://zhiyuan-lee.github.io/focus-valley/) or launch the desktop app. You can start a session in either one without signing up.
 
-**Open it in Chrome, Edge or Safari on a computer.** No sign-up needed.
-
-1. **Set a goal.** Open the [live demo](https://zhiyuan-lee.github.io/focus-valley/), choose **Start focusing** and write down what you want to focus on, like "finish chapter three". Then set how long you want to focus, say 25 minutes. The interface follows your browser language; you can change it in Settings.
+1. **Set a goal.** On the welcome screen, choose **Start focusing** and write down what you want to focus on, like "finish chapter three". Then set how long you want to focus, say 25 minutes.
 2. **Set up the walk.** Pick the time of day (morning / afternoon / dusk / night), the season (spring / summer / autumn / winter) and the companion who will keep you company (traveler / rabbit / fox / tuxedo cat / Shiba Inu), in any combination.
 3. **Start focusing.** Choose **Start focusing** and the walk begins! Your companion wanders the valley as it pleases: to the great tree, the flower slope, the lakeshore, or up the hill to look out over the village. The camera follows gently behind, so you see the scenery along the way. For a more immersive view, go full screen (F). To make it your own, open **Settings** at the bottom (S) to change walking speed, sound, display and more (see the settings panel below).
 4. **Get on with your work.** While your companion walks, you focus on your own thing. To pause, choose **Pause** (Space); to end early, press and hold **Hold to end**.
-5. **When time is up, look back.** After the session you can see the route you walked and save a share card to send to friends. Don't worry: your goals, focus history and preferences stay in your own browser and are never uploaded.
+5. **When time is up, look back.** After the session you can see the route you walked and save a share card to send to friends.
 
 ### Shortcuts
 
@@ -109,31 +107,31 @@ Each season has its own soundtrack, or pick a track yourself in Settings.
 
 ## 3. Privacy
 
-- The web version stores your goals, focus history and preferences in your browser. The desktop app stores them locally on your computer.
-- To know how many people use it, in China and elsewhere, the site anonymously counts how often it is opened, how many sessions start and finish, and how many share cards are made, plus visitors' country and browser language. Counting is done by [GoatCounter](https://www.goatcounter.com/), which derives the country from the IP address and does not store the IP. No cookies, no identifiers stored in your browser, and no referrer, screen size, region or goal text. Nothing at all is counted when your browser sends Do Not Track.
+- The web version stores your goals, focus history and preferences in your browser. The desktop app stores them on your computer. The two keep separate records.
+- The desktop app sends no usage statistics. The web version anonymously counts how often it is opened, how many sessions start and finish, and how many share cards are made, plus visitors' country and browser language. Counting is done by [GoatCounter](https://www.goatcounter.com/), which derives the country from the IP address and does not store the IP. No cookies, no identifiers stored in your browser, and no referrer, screen size, region or goal text. Nothing at all is counted when your browser sends Do Not Track.
 
 ## 4. FAQ
 
 <details>
 <summary>It's stuttering. What can I do?</summary>
 
-First make sure hardware acceleration (also called graphics acceleration) is on: in Chrome, turn on "Use graphics acceleration when available" under Settings → System; in Edge, the same option is under Settings → System and performance. Restart the browser afterwards. Safari has it on by default.
+In Focus Valley, open Settings → Graphics and choose Balanced or Smooth. If the frame rate stays low, you may also see a suggestion to adjust graphics on the welcome screen or after a session.
 
-If it still stutters, switch Graphics to Balanced or Smooth in Settings. If the frame rate stays low, the site will also suggest switching, on the start screen or after the session ends, never while you focus.
+If you use the web version, check graphics acceleration in your browser. In Chrome, open Settings → System. In Edge, open Settings → System and performance. Restart the browser after enabling it.
 
 </details>
 
 <details>
-<summary>Does the timer stop if I switch tabs?</summary>
+<summary>Does the timer keep running if I switch tabs or minimize the app?</summary>
 
-No. Timing follows the real clock, not the frame rate. While the valley is out of sight it stops drawing to save power. During a session the site also asks to keep the screen awake, so it's fine to leave open for hours.
+Yes. Your session keeps running when you switch browser tabs or minimize the app. The valley pauses drawing while hidden to save power. If your computer goes to sleep during a desktop session, the timer pauses. You can resume it when you wake the computer.
 
 </details>
 
 <details>
 <summary>Does it work on a phone?</summary>
 
-It opens, but the valley is made for a computer screen and graphics card, so a computer is recommended.
+You can open the web version in a mobile browser. The valley is designed for a computer screen and graphics hardware, so we recommend using a computer.
 
 </details>
 
@@ -158,7 +156,9 @@ The full static build is about 25.8 MiB of scene scripts, models, textures and a
 
 </details>
 
-## 5. Run it locally
+## 5. Run from source
+
+To build the desktop app, see the [desktop build instructions](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/desktop/README.md). The commands below run the web version locally.
 
 You need Node.js (see `engines.node` in [package.json](package.json)) and a browser with WebGL 2.
 
@@ -174,7 +174,7 @@ npm run build
 npm run serve      # http://127.0.0.1:5383
 ```
 
-Every push to `main` is built and deployed to GitHub Pages by GitHub Actions.
+GitHub Actions deploys the web version to GitHub Pages.
 
 ## 6. Origins and credits
 
@@ -194,6 +194,6 @@ Thanks also to Kenney for the footsteps and Quaternius for the base animations (
 - Code: [MIT](LICENSE)
 - Original artwork: [CC0 1.0](public/LICENSES/CC0-1.0.txt)
 - New artwork (seasons, night sky, animal companions, screenshots and README images): [CC BY 4.0](public/LICENSES/CC-BY-4.0.txt). Please credit: `专注山谷 / Focus Valley, ZhiYuan Lee, CC BY 4.0, https://github.com/ZhiYuan-Lee/focus-valley`
-- Seasonal music: all rights reserved by ZhiYuan Lee, for listening on this website and within the three existing complete 0.1.2 installers distributed through the official GitHub Releases and Feishu download pages. Separate distribution of the tracks or use in another project requires permission. See the [music notice](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/public/music/NOTICE.txt).
+- Seasonal music: all rights reserved by ZhiYuan Lee, for listening on this website and within the three official desktop installers listed in the [music notice](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/public/music/NOTICE.txt). Separate distribution of the tracks or use in another project requires permission.
 
 See the [attribution and licensing register](NOTICE.md) for each source and third-party exceptions. Questions and ideas are welcome on [Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues).

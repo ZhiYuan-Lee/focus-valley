@@ -16,9 +16,9 @@
 
 </div>
 
-## 桌面 App 下载 · 0.1.2
+## 桌面 App 下载
 
-安装后可以离线专注，目标、记录和偏好保存在这台电脑上。网页和 App 各自保存记录。
+安装后即可离线专注。
 
 | 你的电脑 | 安装包 |
 |---|---|
@@ -28,19 +28,17 @@
 
 Mac 可在  →「关于本机」查看芯片。两份 Mac 安装包均已签名并通过 Apple 公证。Windows 安装包未签名，首次安装可能提示“未知发布者”。
 
-[飞书备用下载与安装指南](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [GitHub Release 与 SHA-256 校验值](https://github.com/ZhiYuan-Lee/focus-valley/releases/tag/desktop-v0.1.2) · [桌面版源码与构建说明](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/desktop/README.md)
+[飞书备用下载与安装指南](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [GitHub Release 与 SHA-256 校验值](https://github.com/ZhiYuan-Lee/focus-valley/releases/tag/desktop-v0.1.2)
 
 ## 一、怎么用
 
-### 网页版使用步骤
+打开[网页版](https://zhiyuan-lee.github.io/focus-valley/)或电脑上已安装的专注山谷 App，就可以开始。两种方式都无需注册。
 
-**推荐用电脑上的 Chrome、Edge 或 Safari 打开。** 不用注册，打开即用。
-
-1. **设定目标。** 打开[在线体验](https://zhiyuan-lee.github.io/focus-valley/)，点“开始专注”，写一句你要专注的目标，比如“读完第三章”，再设定好你想专注的时长，比如 25 分钟。
+1. **设定目标。** 在山谷首页点“开始专注”，写一句你要专注的目标，比如“读完第三章”，再设定好你想专注的时长，比如 25 分钟。
 2. **漫游设置。** 选择你希望开始漫游的时刻（清晨 / 午后 / 黄昏 / 夜晚）、季节（春 / 夏 / 秋 / 冬），以及希望陪伴你的角色（旅人 / 白兔 / 狐狸 / 奶牛猫 / 柴犬），任由你组合。
 3. **开始专注。** 点“开始专注”，就正式开始漫游旅程啦！角色会自己在山谷里随心所欲地漫游，走向大树、花坡、湖边，或者去坡上望一眼远处的村庄。镜头始终缓缓跟随，你也能看到一路的风景。想沉浸式体验，可以打开全屏（快捷键 F）；想要更多个性化的设置，可以点底部的“设置”（快捷键 S），修改角色步行速度、声音、显示等（详见下文设置面板）。
 4. **只管做你的事。** 角色在山谷漫游时，你可以专注做自己的事情。想暂停就点“暂停”（快捷键空格），想提前结束就按住“长按结束”。
-5. **时间到了，回头看看。** 结束专注后，你可以查看本轮专注走过的路线，也可以保存分享卡，分享给其他小伙伴。别担心，你写下的目标、专注的所有记录和偏好设置，都只保存在你自己的浏览器里，不会上传。
+5. **时间到了，回头看看。** 结束专注后，你可以查看本轮专注走过的路线，也可以保存分享卡，分享给其他小伙伴。
 
 ### 快捷操作
 
@@ -102,31 +100,31 @@ Mac 可在  →「关于本机」查看芯片。两份 Mac 安装包均已签
 
 ## 三、隐私
 
-- 网页版将目标、专注记录和偏好保存在当前浏览器。桌面 App 将这些数据保存在本机。
-- 为了知道有多少人在用、国内外各有多少，网站会匿名统计打开、开始、完成专注和生成分享卡的次数，以及访问者所在的国家和浏览器语言。统计服务是 [GoatCounter](https://www.goatcounter.com/)：它用 IP 地址推算出国家后不保存 IP；不使用 Cookie，不在你的浏览器里存任何编号，也不记录来源页、屏幕尺寸、省市或你写的目标。浏览器开启了“请勿追踪”时，一次也不统计。
+- 网页版将目标、专注记录和偏好保存在当前浏览器。桌面 App 将这些数据保存在本机。两边的记录各自保存。
+- 桌面 App 不上传使用统计。网页版会匿名统计打开、开始、完成专注和生成分享卡的次数，以及访问者所在的国家和浏览器语言。统计服务是 [GoatCounter](https://www.goatcounter.com/)：它用 IP 地址推算出国家后不保存 IP；不使用 Cookie，不在你的浏览器里存任何编号，也不记录来源页、屏幕尺寸、省市或你写的目标。浏览器开启了“请勿追踪”时，一次也不统计。
 
 ## 四、常见问题
 
 <details>
 <summary>画面卡顿怎么办？</summary>
 
-先确认浏览器开启了硬件加速（也叫“图形加速”）：Chrome 在“设置 → 系统”里打开“使用图形加速功能”，Edge 在“设置 → 系统和性能”里打开“在可用时使用图形加速”，改完重启浏览器。Safari 默认已开启。
+在山谷的“设置 → 画质”里选“均衡”或“流畅”。如果帧率持续偏低，山谷也会在开始页或专注结束后提示你调整画质。
 
-还是卡的话，在设置里把画质换成“均衡”或“流畅”。如果画面持续偏卡，网站也会在开始页或这一轮结束后提示你切换画质，专注中不会打扰你。
+如果用的是网页版，还可以检查浏览器的图形加速设置。Chrome 的选项在“设置 → 系统”，Edge 在“设置 → 系统和性能”。开启后重启浏览器。
 
 </details>
 
 <details>
-<summary>切到别的标签页，计时会停吗？</summary>
+<summary>切换标签页或最小化 App，计时会停吗？</summary>
 
-不会。计时按真实时间走，和画面帧数无关；山谷不在眼前时会停止绘制，更省电。专注中网站会请求保持屏幕常亮，适合长时间开着。
+切换标签页或最小化 App 后，专注会继续计时。山谷隐藏时会暂停绘制画面以节省电量。使用桌面 App 时，如果电脑进入休眠，本轮专注会暂停，唤醒后可以手动继续。
 
 </details>
 
 <details>
 <summary>手机能用吗？</summary>
 
-能打开，但山谷是按电脑屏幕和显卡来做的，推荐用电脑。
+手机可以用浏览器打开网页版。山谷是按电脑屏幕和显卡设计的，推荐在电脑上使用。
 
 </details>
 
@@ -151,7 +149,9 @@ Mac 可在  →「关于本机」查看芯片。两份 Mac 安装包均已签
 
 </details>
 
-## 五、本地运行
+## 五、从源码运行
+
+构建桌面 App 请参阅[桌面版构建说明](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/desktop/README.md)。以下命令用于在本机运行网页版。
 
 需要 Node.js（版本见 [package.json](package.json) 的 `engines.node`）和支持 WebGL 2 的浏览器。
 
@@ -167,7 +167,7 @@ npm run build
 npm run serve      # http://127.0.0.1:5383
 ```
 
-推送到 `main` 后，GitHub Actions 会自动构建并发布到 GitHub Pages。
+网页版通过 GitHub Actions 部署到 GitHub Pages。
 
 ## 六、来源与致谢
 
@@ -187,6 +187,6 @@ npm run serve      # http://127.0.0.1:5383
 - 代码：[MIT](LICENSE)
 - 原作美术：[CC0 1.0](public/LICENSES/CC0-1.0.txt)
 - 本项目新增美术（四季、夜空、同行动物、截图与 README 配图）：[CC BY 4.0](public/LICENSES/CC-BY-4.0.txt)。转载或二创请署名：`专注山谷 / Focus Valley，ZhiYuan Lee，CC BY 4.0，https://github.com/ZhiYuan-Lee/focus-valley`
-- 四季音乐：ZhiYuan Lee 保留所有权利，可在本站收听，亦可随官方 GitHub Releases 和飞书下载页分发的三个现有 0.1.2 完整安装包供用户在 App 内收听。单独分发音轨或用于其他项目须另行许可。见[配乐授权说明](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/public/music/NOTICE.txt)
+- 四季音乐：ZhiYuan Lee 保留所有权利，可在网页版和[配乐授权说明](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/public/music/NOTICE.txt)列出的三个官方桌面安装包内收听。单独分发音轨或用于其他项目须另行许可。
 
 各部分来源与第三方例外见[来源与许可登记](NOTICE.md)。欢迎在 [Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues) 反馈问题或提建议。
