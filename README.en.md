@@ -4,7 +4,7 @@
 
 # Focus Valley
 
-**A Pomodoro timer in your browser. Write down what you want to get done, set a focus time, and let a little companion walk through the valley with you, to calm music, while you work.**
+**A Pomodoro timer for the web, Mac and Windows. Write down what you want to get done, set a focus time, and let a little companion walk through the valley with you, to calm music, while you work.**
 
 A derivative of [painted-valley](https://patch.gg/blendi/painted-valley), an open-source project by Blendi ([@BlendiByl](https://x.com/BlendiByl)) on Patch. Thank you, Blendi, for opening up this valley.
 
@@ -16,9 +16,23 @@ A derivative of [painted-valley](https://patch.gg/blendi/painted-valley), an ope
 
 </div>
 
+## Download the desktop app · 0.1.2
+
+Focus offline after installation. Your goals, history and preferences stay on this computer. The web and desktop apps keep separate records.
+
+| Your computer | Installer |
+|---|---|
+| Mac with Apple silicon (M-series), macOS 13 or later | [Download Apple silicon DMG · 145 MiB](https://github.com/ZhiYuan-Lee/focus-valley/releases/download/desktop-v0.1.2/Focus-Valley-0.1.2-mac-arm64.dmg) |
+| Mac with an Intel processor, macOS 13 or later | [Download Intel DMG · 153 MiB](https://github.com/ZhiYuan-Lee/focus-valley/releases/download/desktop-v0.1.2/Focus-Valley-0.1.2-mac-x64.dmg) |
+| Windows 10 or 11, x64 | [Download Windows installer · 130 MiB](https://github.com/ZhiYuan-Lee/focus-valley/releases/download/desktop-v0.1.2/Focus-Valley-0.1.2-Windows-x64-Setup.exe) |
+
+On a Mac, check Apple menu → About This Mac to find your chip. Both Mac builds are signed and notarized. The Windows installer is unsigned, so Windows may show “Unknown publisher.”
+
+[Alternative downloads and installation guide on Feishu](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [GitHub Release and SHA-256 checksums](https://github.com/ZhiYuan-Lee/focus-valley/releases/tag/desktop-v0.1.2) · [Desktop source and build instructions](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/desktop/README.md)
+
 ## 1. How to use it
 
-### Steps
+### Using the web version
 
 **Open it in Chrome, Edge or Safari on a computer.** No sign-up needed.
 
@@ -95,7 +109,7 @@ Each season has its own soundtrack, or pick a track yourself in Settings.
 
 ## 3. Privacy
 
-- Your goals, focus history and preferences stay in your own browser and are never uploaded.
+- The web version stores your goals, focus history and preferences in your browser. The desktop app stores them locally on your computer.
 - To know how many people use it, in China and elsewhere, the site anonymously counts how often it is opened, how many sessions start and finish, and how many share cards are made, plus visitors' country and browser language. Counting is done by [GoatCounter](https://www.goatcounter.com/), which derives the country from the IP address and does not store the IP. No cookies, no identifiers stored in your browser, and no referrer, screen size, region or goal text. Nothing at all is counted when your browser sends Do Not Track.
 
 ## 4. FAQ
@@ -180,6 +194,6 @@ Thanks also to Kenney for the footsteps and Quaternius for the base animations (
 - Code: [MIT](LICENSE)
 - Original artwork: [CC0 1.0](public/LICENSES/CC0-1.0.txt)
 - New artwork (seasons, night sky, animal companions, screenshots and README images): [CC BY 4.0](public/LICENSES/CC-BY-4.0.txt). Please credit: `专注山谷 / Focus Valley, ZhiYuan Lee, CC BY 4.0, https://github.com/ZhiYuan-Lee/focus-valley`
-- Seasonal music: all rights reserved by ZhiYuan Lee, for use on this site only. See the [music notice](public/music/NOTICE.txt).
+- Seasonal music: all rights reserved by ZhiYuan Lee, for listening on this website and within the three existing complete 0.1.2 installers distributed through the official GitHub Releases and Feishu download pages. Separate distribution of the tracks or use in another project requires permission. See the [music notice](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/public/music/NOTICE.txt).
 
 See the [attribution and licensing register](NOTICE.md) for each source and third-party exceptions. Questions and ideas are welcome on [Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues).

@@ -4,7 +4,7 @@
 
 # 专注山谷
 
-**网页版番茄时钟，记录下你要完成的事，设定专注时间，接着让小伙伴在山谷里，伴随着舒缓的音乐，一边漫步一边陪伴你吧～**
+**一款可以在网页、Mac 和 Windows 上使用的番茄时钟。记录下你要完成的事，设定专注时间，接着让小伙伴在山谷里，伴随着舒缓的音乐，一边漫步一边陪伴你吧～**
 
 基于 Blendi（[@BlendiByl](https://x.com/BlendiByl)）在 Patch 上开源的项目 [painted-valley](https://patch.gg/blendi/painted-valley) 二次创作，谢谢 Blendi 把这座山谷开放出来。
 
@@ -16,9 +16,23 @@
 
 </div>
 
+## 桌面 App 下载 · 0.1.2
+
+安装后可以离线专注，目标、记录和偏好保存在这台电脑上。网页和 App 各自保存记录。
+
+| 你的电脑 | 安装包 |
+|---|---|
+| Mac · Apple 芯片（M 系列），macOS 13 或更高版本 | [下载 Apple 芯片版 DMG · 145 MiB](https://github.com/ZhiYuan-Lee/focus-valley/releases/download/desktop-v0.1.2/Focus-Valley-0.1.2-mac-arm64.dmg) |
+| Mac · Intel，macOS 13 或更高版本 | [下载 Intel 版 DMG · 153 MiB](https://github.com/ZhiYuan-Lee/focus-valley/releases/download/desktop-v0.1.2/Focus-Valley-0.1.2-mac-x64.dmg) |
+| Windows 10 / 11 · x64 | [下载安装程序 · 130 MiB](https://github.com/ZhiYuan-Lee/focus-valley/releases/download/desktop-v0.1.2/Focus-Valley-0.1.2-Windows-x64-Setup.exe) |
+
+Mac 可在  →「关于本机」查看芯片。两份 Mac 安装包均已签名并通过 Apple 公证。Windows 安装包未签名，首次安装可能提示“未知发布者”。
+
+[飞书备用下载与安装指南](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [GitHub Release 与 SHA-256 校验值](https://github.com/ZhiYuan-Lee/focus-valley/releases/tag/desktop-v0.1.2) · [桌面版源码与构建说明](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/desktop/README.md)
+
 ## 一、怎么用
 
-### 使用步骤
+### 网页版使用步骤
 
 **推荐用电脑上的 Chrome、Edge 或 Safari 打开。** 不用注册，打开即用。
 
@@ -88,7 +102,7 @@
 
 ## 三、隐私
 
-- 你写下的目标、专注记录和偏好设置，只保存在你自己的浏览器里，不会上传。
+- 网页版将目标、专注记录和偏好保存在当前浏览器。桌面 App 将这些数据保存在本机。
 - 为了知道有多少人在用、国内外各有多少，网站会匿名统计打开、开始、完成专注和生成分享卡的次数，以及访问者所在的国家和浏览器语言。统计服务是 [GoatCounter](https://www.goatcounter.com/)：它用 IP 地址推算出国家后不保存 IP；不使用 Cookie，不在你的浏览器里存任何编号，也不记录来源页、屏幕尺寸、省市或你写的目标。浏览器开启了“请勿追踪”时，一次也不统计。
 
 ## 四、常见问题
@@ -173,6 +187,6 @@ npm run serve      # http://127.0.0.1:5383
 - 代码：[MIT](LICENSE)
 - 原作美术：[CC0 1.0](public/LICENSES/CC0-1.0.txt)
 - 本项目新增美术（四季、夜空、同行动物、截图与 README 配图）：[CC BY 4.0](public/LICENSES/CC-BY-4.0.txt)。转载或二创请署名：`专注山谷 / Focus Valley，ZhiYuan Lee，CC BY 4.0，https://github.com/ZhiYuan-Lee/focus-valley`
-- 四季音乐：ZhiYuan Lee 保留所有权利，仅供本站使用，见[音乐声明](public/music/NOTICE.txt)
+- 四季音乐：ZhiYuan Lee 保留所有权利，可在本站收听，亦可随官方 GitHub Releases 和飞书下载页分发的三个现有 0.1.2 完整安装包供用户在 App 内收听。单独分发音轨或用于其他项目须另行许可。见[配乐授权说明](https://github.com/ZhiYuan-Lee/focus-valley/blob/desktop-v0.1.2/public/music/NOTICE.txt)
 
 各部分来源与第三方例外见[来源与许可登记](NOTICE.md)。欢迎在 [Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues) 反馈问题或提建议。
