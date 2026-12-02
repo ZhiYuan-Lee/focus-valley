@@ -1,0 +1,63 @@
+import { executablePath } from './test-app.mjs';
+import assert from 'node:assert/strict';
+import { mkdtemp } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { _electron as electron } from 'playwright-core';
+
+const profile=await mkdtemp(path.join(os.tmpdir(),'valley-history-'));
+const app=await electron.launch({executablePath,args:['--user-data-dir='+profile]});
+try {
+  const page=await app.firstWindow();
+  await page.emulateMedia({reducedMotion:'reduce'});
+  const state=value=>page.waitForFunction(s=>window.__tg?.focus?.state===s,value,{timeout:90000});
+  const click=name=>page.locator('[data-act="'+name+'"]').click();
+  const stats=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('zsg-focus-stats')));
+  await state('start');
+  await app.evaluate(({shell})=>{shell.openExternal=async url=>{globalThis.qaExternal=url;};});
+  await page.keyboard.press('i');
+  await page.locator('#valley-about a').click();
+  assert.equal(await app.evaluate(()=>globalThis.qaExternal),'https://patch.gg/blendi/painted-valley');
+  await page.keyboard.press('i');
+  await click('configure');
+  const wheel=page.locator('[data-key="role"]');
+  await wheel.scrollIntoViewIfNeeded();
+  await wheel.hover();
+  const initial=Number(await wheel.getAttribute('aria-valuenow'));
+  await page.mouse.wheel(0,80);
+  await page.waitForFunction(i=>Number(document.querySelector('[data-key="role"]').getAttribute('aria-valuenow'))===i+1,initial);
+  const box=await wheel.boundingBox();
+  const y=box.y+box.height/2;
+  await page.mouse.move(box.x+box.width*0.4,y);
+  await page.mouse.down();
+  await page.mouse.move(box.x+box.width*0.4+box.width/3,y,{steps:12});
+  await page.mouse.up();
+  await page.waitForFunction(i=>Number(document.querySelector('[data-key="role"]').getAttribute('aria-valuenow'))===i,initial);
+  const minutes=page.locator('.minute-wheel');
+  await minutes.press('Home');
+  await minutes.hover(); await page.mouse.wheel(0,80);
+  await page.waitForFunction(()=>document.querySelector('.minute-wheel').getAttribute('aria-valuenow')==='2');
+  await minutes.press('Home');
+  console.log('PASS scoped external credit link, mouse wheel and drag pickers');
+  for(let round=1;round<=2;round++){
+    if(await page.locator('.settings-face').isHidden()) await click('configure');
+    await minutes.press('Home');
+    await page.locator('.goal').fill('回归 '+round);
+    await page.locator('.goal').press('Enter');
+    await state('focus'); await state('done');
+    await page.waitForFunction(n=>JSON.parse(localStorage.getItem('zsg-focus-stats'))?.totalMinutes===n,round);
+    const saved=await stats();
+    assert.equal(saved.totalMinutes,round);
+    assert.equal(saved.minutes,round);
+    assert.equal(await page.locator('[data-f="done-goal"]').innerText(),'回归 '+round);
+    await click('again');
+  }
+  if(await page.locator('.settings-face').isHidden()) await click('configure');
+  await click('go'); await state('focus');
+  const end=page.locator('[data-act="end"]');
+  const rect=await end.boundingBox();
+  await page.mouse.move(rect.x+rect.width/2,rect.y+rect.height/2); await page.mouse.down();
+  await state('done'); await page.mouse.up();
+  assert.equal((await stats()).totalMinutes,2);
+  console.log('PASS two natural completions, daily/total accumulation, goal entry, mouse hold and early-end accounting');
+} finally {await app.close();}

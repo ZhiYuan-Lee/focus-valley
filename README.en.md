@@ -16,6 +16,8 @@ A derivative of [painted-valley](https://patch.gg/blendi/painted-valley), an ope
 
 </div>
 
+**Focus Valley Desktop 0.1.2** runs on macOS 13 or later (separate Apple silicon and Intel downloads) and Windows 10/11 x64. It works offline and keeps focus history and settings on your computer. The Windows installer is unsigned. [Downloads and installation guide](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [Build from source](desktop/README.md)
+
 ## 1. How to use it
 
 ### Steps
@@ -180,6 +182,6 @@ Thanks also to Kenney for the footsteps and Quaternius for the base animations (
 - Code: [MIT](LICENSE)
 - Original artwork: [CC0 1.0](public/LICENSES/CC0-1.0.txt)
 - New artwork (seasons, night sky, animal companions, screenshots and README images): [CC BY 4.0](public/LICENSES/CC-BY-4.0.txt). Please credit: `专注山谷 / Focus Valley, ZhiYuan Lee, CC BY 4.0, https://github.com/ZhiYuan-Lee/focus-valley`
-- Seasonal music: all rights reserved by ZhiYuan Lee, for use on this site only. See the [music notice](public/music/NOTICE.txt).
+- ZhiYuan Lee reserves all rights in the seasonal music. You can listen on this website or in the three existing complete 0.1.2 installers distributed through the official GitHub Releases and Feishu download pages. Separate distribution of the tracks or use in other projects requires permission. See the [music notice](public/music/NOTICE.txt).
 
 See the [attribution and licensing register](NOTICE.md) for each source and third-party exceptions. Questions and ideas are welcome on [Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues).

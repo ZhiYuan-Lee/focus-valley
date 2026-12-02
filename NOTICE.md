@@ -28,9 +28,9 @@ The README images in [.github/readme/](.github/readme/) (the roaming animation a
 
 ## 音乐 / Music
 
-四季背景音乐仅供专注山谷网站使用。ZhiYuan Lee 保留所有权利，详见[音乐声明](public/music/NOTICE.txt)。
+ZhiYuan Lee 保留四首配乐的权利。除网站使用外，专注山谷可通过官方 GitHub Releases 和飞书下载页分发现有三个 0.1.2 完整安装包，供用户在应用内收听。单独分发音轨或用于其他项目须另行许可。详见[音乐声明](public/music/NOTICE.txt)。
 
-The four seasonal recordings are reserved for use on the Focus Valley website. All rights reserved by ZhiYuan Lee. See the [music notice](public/music/NOTICE.txt).
+ZhiYuan Lee reserves all rights in the four seasonal recordings. In addition to their use on the website, Focus Valley may distribute the tracks within its three existing complete 0.1.2 installers through the official GitHub Releases and Feishu download pages for in-app listening. Distributing the tracks separately or using them in another project requires separate permission. See the [music notice](public/music/NOTICE.txt).
 
 ## 第三方依赖 / Dependencies
 

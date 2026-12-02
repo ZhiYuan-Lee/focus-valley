@@ -16,6 +16,8 @@
 
 </div>
 
+**桌面版 0.1.2** 支持 macOS 13 及以上（Apple 芯片和 Intel 分包）和 Windows 10/11 x64。安装后可以离线专注，记录和设置保存在这台电脑上。Windows 安装包未签名。[双语下载与安装指南](https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce) · [从源码构建](desktop/README.md)
+
 ## 一、怎么用
 
 ### 使用步骤
@@ -173,6 +175,6 @@ npm run serve      # http://127.0.0.1:5383
 - 代码：[MIT](LICENSE)
 - 原作美术：[CC0 1.0](public/LICENSES/CC0-1.0.txt)
 - 本项目新增美术（四季、夜空、同行动物、截图与 README 配图）：[CC BY 4.0](public/LICENSES/CC-BY-4.0.txt)。转载或二创请署名：`专注山谷 / Focus Valley，ZhiYuan Lee，CC BY 4.0，https://github.com/ZhiYuan-Lee/focus-valley`
-- 四季音乐：ZhiYuan Lee 保留所有权利，仅供本站使用，见[音乐声明](public/music/NOTICE.txt)
+- 四季音乐由 ZhiYuan Lee 保留权利，可在本站和经官方 GitHub Releases、飞书下载页分发的三个现有 0.1.2 完整安装包内收听。单独分发音轨或用于其他项目须另行许可。见[音乐声明](public/music/NOTICE.txt)
 
 各部分来源与第三方例外见[来源与许可登记](NOTICE.md)。欢迎在 [Issues](https://github.com/ZhiYuan-Lee/focus-valley/issues) 反馈问题或提建议。

@@ -10,7 +10,7 @@ const ENDPOINT = 'https://zhiyuanlee.goatcounter.com/count';
 const local = /^(localhost|127\.0\.0\.1|\[::1\]|.*\.localhost)$/.test(location.hostname);
 const demo = Number(new URLSearchParams(location.search).get('speed')) > 1;
 const optedOut = navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl === true;
-const off = !ENDPOINT || local || demo || optedOut;
+const off = Boolean(window.valleyDesktop) || !ENDPOINT || local || demo || optedOut;
 
 export function count(name) {
   if (off) return;

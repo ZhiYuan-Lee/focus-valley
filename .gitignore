@@ -14,3 +14,4 @@ shots/*
 .env
 .test/
 .DS_Store
+out/

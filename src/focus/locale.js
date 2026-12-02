@@ -1,4 +1,6 @@
 const english = {
+  "跟随系统": "Follow system",
+  "专注记录和设置保存在这台电脑上，桌面版不上传使用统计。": "Focus history and settings stay on this computer. The desktop app does not send usage statistics.",
   "正午": "Noon",
   "金色时刻": "Golden hour",
   "日落": "Sunset",
@@ -97,7 +99,7 @@ const english = {
   "专注山谷新增的网页代码采用 MIT 许可。本项目新增的四季、夜空与同行动物美术采用 CC BY 4.0。感谢 Kenney 的脚步声和 Quaternius 的基础动作（CC0 1.0）、three.js（MIT）和 Rapier（Apache-2.0）。": "Focus Valley’s additional web code uses the MIT license. The project’s new seasonal, night-sky and animal companion artwork is licensed under CC BY 4.0. Thanks to Kenney for footsteps and Quaternius for base animations (CC0 1.0), three.js (MIT) and Rapier (Apache-2.0).",
   "MIT 许可原文": "MIT license text",
   "原作许可明细": "Original license details",
-  "四首背景音乐由 ZhiYuan Lee 使用 Suno 生成，保留权利，仅供本站使用。": "ZhiYuan Lee generated these four tracks using Suno. All rights reserved. For use on this site only.",
+  "四首配乐由 ZhiYuan Lee 使用 Suno 生成，保留所有权利。你可以在专注山谷网站收听，也可以在通过官方 GitHub Releases 和飞书下载页分发的三个现有 0.1.2 完整安装包内收听。单独分发音轨或用于其他项目须另行许可。": "ZhiYuan Lee generated these four tracks with Suno and reserves all rights in the recordings. You can listen on the Focus Valley website or in the three existing complete 0.1.2 installers distributed through the official GitHub Releases and Feishu download pages. Distributing the tracks separately or using them in another project requires separate permission.",
   "提前结束": "Ended early",
   "专注完成": "Session complete",
   "演示计时未计入统计": "Demo time is excluded from your totals",

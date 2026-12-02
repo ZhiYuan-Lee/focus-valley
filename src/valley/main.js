@@ -813,11 +813,18 @@ window.__tg = { sounds, walker, follow, input, wanderer, animator, setThird, sta
 // ---- the loop's switch ----------------------------------------------------------------------------------------
 let last = 0;
 let running = false;
+let desktopHidden = false;
+window.valleyDesktop?.onEvent(type => {
+  if (type !== 'hidden' && type !== 'visible') return;
+  desktopHidden = type === 'hidden';
+  run();
+});
+window.__tg.drawnFrames = 0;
 const FPS = params.has('fps') ? Number(params.get('fps')) : 30;
 document.addEventListener('visibilitychange', () => run());
 /** Draws while the page says the demo can be seen, and not at all while it can't. */
 function run() {
-  const want = shown && !document.hidden && !stepped;
+  const want = shown && !desktopHidden && !document.hidden && !stepped;
   if (want === running) return;
   running = want;
   last = performance.now();
@@ -829,6 +836,7 @@ function run() {
           if (now - last < 1000 / FPS - 2) return;
           const dt = Math.min(0.05, Math.max(0, (now - last) / 1000));
           last = now;
+          window.__tg.drawnFrames++;
           if (monitor?.sample(now)) focus?.suggestQuality();
           tick(dt);
         }

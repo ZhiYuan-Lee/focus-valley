@@ -6,7 +6,7 @@ export function preferredQuality() {
     const saved = localStorage.getItem(qualityKey);
     if (qualityNames.has(saved)) return saved;
   } catch {}
-  return 'high';
+  return window.valleyDesktop ? 'medium' : 'high';
 }
 
 // Count rendered frames, after the limiter and before simulation-time clamping.

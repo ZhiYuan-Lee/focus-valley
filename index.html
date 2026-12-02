@@ -215,9 +215,11 @@
     <script>
       // Resolve before the first frame and reuse the same rule for live switches.
       window.applyValleyLanguage = function (choice) {
-        const tags = navigator.languages?.length ? navigator.languages : [navigator.language];
+        const tags = window.valleyDesktop ? window.valleyDesktop.systemLanguages().slice(0, 1)
+          : (navigator.languages?.length ? navigator.languages : [navigator.language]);
         const match = tags.map(tag => tag?.toLowerCase().split('-')[0]).find(tag => tag === 'zh' || tag === 'en');
         const lang = choice === 'zh' || choice === 'en' ? choice : match || 'en';
+        window.valleyDesktop?.setLanguage(lang);
         const en = lang === 'en';
         document.documentElement.lang = en ? 'en' : 'zh-CN';
         document.title = en ? 'Focus Valley' : '专注山谷';

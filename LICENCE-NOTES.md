@@ -4,7 +4,7 @@
 
 # Licence notes: painted valley
 
-Code MIT. Upstream art listed below is CC0 1.0. Seasonal music is reserved for this site only, as described in public/music/NOTICE.txt. Checked 2026-11-11.
+Code MIT. Upstream art listed below is CC0 1.0. Checked 2026-11-11. For the seasonal recordings and the three official desktop 0.1.2 installers, see the [Focus Valley music notice](public/music/NOTICE.txt).
 
 | Part | Where it came from | Licence | In this repo? |
 |---|---|---|---|

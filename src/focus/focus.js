@@ -207,8 +207,8 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
           <fieldset class="music-options" data-quality><legend>画质</legend>
             <div>${Array.from(qualityNames, ([id,name]) => `<label><input type="radio" name="quality" value="${id}"><span>${name}</span></label>`).join('')}</div>
           </fieldset>
-          <fieldset class="music-options" data-language-options><legend>界面语言 <small data-browser-language></small></legend>
-            <div>${[['auto','自适应'],['zh','中文'],['en','English']].map(([id,name]) => `<label><input type="radio" name="language" value="${id}"><span>${name}</span></label>`).join('')}</div>
+          <fieldset class="music-options" data-language-options><legend>界面语言 <small data-auto-language></small></legend>
+            <div>${[['auto',window.valleyDesktop ? '跟随系统' : '自适应'],['zh','中文'],['en','English']].map(([id,name]) => `<label><input type="radio" name="language" value="${id}"><span>${name}</span></label>`).join('')}</div>
           </fieldset>
         </section>
       </div>
@@ -221,7 +221,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
       <div class="about-columns"><div class="about-content">
         <section>
           <h3>本地数据</h3>
-          <p>专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，以及访问者所在国家和浏览器语言，不保存 IP 地址，不使用 Cookie。</p>
+          <p>${window.valleyDesktop ? '专注记录和设置保存在这台电脑上，桌面版不上传使用统计。' : '专注统计保存在当前浏览器。目标用于本轮专注与分享卡，本页不上传个人信息。网站只匿名统计打开、开始和完成专注的次数，以及访问者所在国家和浏览器语言，不保存 IP 地址，不使用 Cookie。'}</p>
         </section>
         <section>
           <h3>山谷的来源</h3>
@@ -248,7 +248,7 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
             <h4>原作许可明细</h4><pre data-upstream></pre>
         </section>
         <section id="about-music" hidden><h3 tabindex="-1">四季配乐</h3>
-            <p>四首背景音乐由 ZhiYuan Lee 使用 Suno 生成，保留权利，仅供本站使用。</p>
+            <p>四首配乐由 ZhiYuan Lee 使用 Suno 生成，保留所有权利。你可以在专注山谷网站收听，也可以在通过官方 GitHub Releases 和飞书下载页分发的三个现有 0.1.2 完整安装包内收听。单独分发音轨或用于其他项目须另行许可。</p>
             <ul>
               <li>春 · Cherry Bloss over the Valley</li>
               <li>夏 · Hand-Painted Valley</li>
@@ -393,9 +393,9 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
   const languageOptions = preferences.querySelector('[data-language-options]');
   levels.language = ['zh', 'en'].includes(savedLevels.language) ? savedLevels.language : 'auto';
   languageOptions.querySelector(`[value="${levels.language}"]`).checked = true;
-  function showBrowserLanguage() {
+  function refreshLanguage() {
     window.applyValleyLanguage(levels.language);
-    languageOptions.querySelector('[data-browser-language]').textContent =
+    languageOptions.querySelector('[data-auto-language]').textContent =
       levels.language === 'auto' ? (isEnglish() ? '(English)' : '（中文）') : '';
     renderTemplate();
     const rangeMap = root.querySelector('.range-map img');
@@ -421,12 +421,12 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     requestAnimationFrame(placeBars);
   }
   window.addEventListener('languagechange', () => {
-    if (levels.language === 'auto') showBrowserLanguage();
+    if (levels.language === 'auto') refreshLanguage();
   });
   languageOptions.addEventListener('change', ({target}) => {
     levels.language = target.value;
     store.set('zsg-controls', levels);
-    showBrowserLanguage();
+    refreshLanguage();
   });
   const timerSwitch = preferences.querySelector('[data-show-timer]');
   timerSwitch.checked = savedLevels.showTimer !== false;
@@ -701,6 +701,42 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     return (now - session.startAt - session.pausedMs) * speed;
   };
 
+  const desktop = window.valleyDesktop;
+  const checkpointKey = 'zsg-desktop-session-v1';
+  function checkpoint() {
+    if (!desktop || !session || !['focus', 'paused'].includes(state)) return;
+    const savedAt = Date.now();
+    store.set(checkpointKey, {
+      goal, savedAt, session: { ...session, visited: [...session.visited] },
+    });
+  }
+  function scheduleDesktop() {
+    desktop?.schedule(session.pausedAt === null
+      ? Math.ceil(session.startAt + session.pausedMs + session.total / speed) : null);
+    checkpoint();
+  }
+  function showStart() {
+    const saved = desktop && store.get(checkpointKey, null);
+    if (!saved?.session) { show('start'); return; }
+    const old = saved.session;
+    goal = saved.goal;
+    session = { ...old, visited: new Set(old.visited), pausedAt: old.pausedAt ?? saved.savedAt };
+    plan = roam.planner(session.seed, nearestSight());
+    route = null;
+    linger = 0;
+    music?.select(selectedMusic());
+    show('paused');
+    f('paused-num').textContent = setClock(Math.min(session.total, elapsed()));
+  }
+  if (desktop) {
+    window.addEventListener('beforeunload', checkpoint);
+    setInterval(checkpoint, 15000);
+    desktop.onEvent((type, at) => {
+      if (type === 'due') tickClock();
+      if (type === 'suspend' && state === 'focus') pause(at);
+    });
+  }
+
   function begin() {
     if (state !== 'start' || changingFace || settings.hidden || !roam) return;
     readWheel();
@@ -722,28 +758,34 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     $('.progress i').style.width = '0%';
     $('.arrival').classList.remove('on');
     show('focus');
+    scheduleDesktop();
     keepAwake(true);
   }
 
-  function pause() {
+  function pause(at = Date.now()) {
     if (state !== 'focus') return;
     holdEnd();
-    session.pausedAt = Date.now();
+    session.pausedAt = Number.isFinite(at) ? at : Date.now();
     f('paused-num').textContent = setClock(Math.min(session.total, elapsed()));
     show('paused');
+    scheduleDesktop();
   }
   function resume() {
     if (state !== 'paused') return;
     holdEnd();
     if (session.pausedAt) session.pausedMs += Date.now() - session.pausedAt;
     session.pausedAt = null;
+    sounds.start();
     show('focus');
+    scheduleDesktop();
+    keepAwake(true);
   }
   function finish(early) {
     if (!session || (state !== 'focus' && state !== 'paused')) return;
     holdEnd();
     if (!session.pausedAt) session.pausedAt = Date.now();
     session.early = early;
+    if (desktop) { store.set(checkpointKey, null); desktop.schedule(early ? null : 'completed'); }
     count(early ? 'end-early' : 'complete');
     const done = Math.min(session.total, Math.max(0, elapsed()));
     const mins = Math.round(done / 60000);
@@ -1521,6 +1563,6 @@ export function createFocus({ sounds, canvas, params, quality, changeQuality }) 
     $('[data-act="go"]').disabled = false;
   }
   const debug = { get roam() { return roam; }, get minimap() { return minimap; }, get state() { return state; }, get session() { return session; }, get route() { return route; }, get target() { return target; }, begin, finish, pause, resume };
-  showBrowserLanguage();
-  return { suggestQuality, attachScene, panel, showStart: () => show('start'), before, after, debug };
+  refreshLanguage();
+  return { suggestQuality, attachScene, panel, showStart, before, after, debug };
 }

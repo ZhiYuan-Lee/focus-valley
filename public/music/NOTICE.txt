@@ -1,8 +1,22 @@
 四季背景音乐 / Seasonal music — Focus Valley
 
-四季背景音乐由 ZhiYuan Lee 使用 Suno 生成。音乐生成时 ZhiYuan Lee 为 Suno 付费订阅用户；依 Suno 服务条款，订阅期间生成的作品归生成者所有。ZhiYuan Lee 保留所有权利。这些录音不随本仓库的 MIT 或 CC0 许可提供，仅供专注山谷网站使用。未经许可，不得复制、再分发或用于其他项目。
+四首配乐由 ZhiYuan Lee 在 Suno 付费订阅期间生成，保留所有权利。专注山谷网站可使用这些录音。仓库的开源许可不涵盖这些录音。
 
-ZhiYuan Lee generated these four tracks using Suno. ZhiYuan Lee had a paid Suno subscription when the music was generated. Under Suno’s terms of service, works generated during the paid subscription belong to their creator. All rights reserved by ZhiYuan Lee. These recordings are excluded from the repository’s MIT and CC0 licenses and are for use only on the Focus Valley website. Copying, redistribution or use in other projects requires permission.
+ZhiYuan Lee generated the four tracks during a paid Suno subscription and reserves all rights in the recordings. They may be used on the Focus Valley website. The repository’s open licenses do not cover the recordings.
+
+桌面版 0.1.2 / Desktop 0.1.2
+
+ZhiYuan Lee 授权专注山谷通过下列两个官方渠道分发现有三个 0.1.2 完整安装包（Mac Apple 芯片、Mac Intel、Windows x64），其中的四首配乐供用户在应用内收听。单独分发音轨或将其用于其他项目，须另行取得许可。本声明补充这三个安装包内“仅供专注山谷网站使用”的文字。
+
+ZhiYuan Lee authorizes Focus Valley to distribute its three existing complete 0.1.2 installers (Mac Apple silicon, Mac Intel and Windows x64) through the two official channels below, with the four tracks included for listening within the app. Distributing the tracks separately or using them in another project requires separate permission. This supplements the website-only wording inside these three installers.
+
+GitHub Releases — https://github.com/ZhiYuan-Lee/focus-valley/releases
+飞书下载页 / Feishu download page — https://zia517eenmu.feishu.cn/docx/B5Rhd6fXnoc60gxtdWnc9trJnce
+
+SHA-256
+96fa26ddd03d1d7fa3237a4a6d9aa91becf1866721dff35bd757d132c7a6cf8f  专注山谷-0.1.2-mac-arm64.dmg
+95053a9b709dfd9fadeb82adc4ca47c779d1a878eaeb5c464ab84af0d1b73694  专注山谷-0.1.2-mac-x64.dmg
+93f4f8c26ba7551b158823794f6284cb9e0265bfbdd2b11d002dc38fac07f8e9  专注山谷-0.1.2-Windows-x64-Setup.exe
 
 春 / Spring — Cherry Bloss over the Valley
 夏 / Summer — Hand-Painted Valley
